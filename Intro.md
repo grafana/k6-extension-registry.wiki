@@ -3,9 +3,7 @@ marp: true
 theme: uncover
 ---
 
-## k6 Extension Registry ...
-
-# ...Reloaded
+## k6 Extension Registry Reloaded
 
 https://registry.k6.io
 +
