@@ -10,6 +10,10 @@ https://registry.k6.io
 https://github.com/grafana/k6-extension-registry
 
 <!--
+This is a short presentation and demo about k6 extension registry refactoring.
+
+The primary motivator was that k6 binary provisioning would rely heavily on the extension catalog. The extension catalog is an alternative representation of the extension registry.
+
 -->
 
 ---
@@ -36,6 +40,26 @@ https://github.com/grafana/k6-extension-registry
 }
 ```
 
+<!--
+
+Let's see what a registry entry looks like before the refactor.
+
+There is an extensions.json file somewhere 2-3 levels deep in the k6-docs repository. That is, the registry is a second-class citizen in a documentation repository.
+
+As we can see, the format of JSON is special, arrays with a small number of elements in a row. Most editors do not format JSON in this way, I also had difficulty with this when I registered my first extensions.
+This formatting is probably for better readability.
+
+A more serious problem is that there is no JSON schema for validating and documenting the content of the file.
+
+The tier property accidentally became an array type, even though an extension belongs to either the community or official tier.
+
+There is a cloudEnabled flag, but this is not scalable to multiple products. For example, if an extension is only available in synthetic monitoring.
+
+There are irrelevant, unused properties such as author or logo. These are just unnecessary noise during registration (is it necessary?, what should the logo be? and so on)
+
+The value of certain properties is not updated, it is outdated. For example, the number of stars.
+-->
+
 ---
 
 ### before: problems
@@ -47,6 +71,12 @@ https://github.com/grafana/k6-extension-registry
 - product list cannot be extended (**cloudEnabled**)
 - irrelevant and unused properties (**author**, **logo**)
 - properties with outdated values (**stars**)
+
+<!--
+
+The problems with the current registry are summarized here.
+
+-->
 
 ---
 
@@ -65,6 +95,20 @@ https://github.com/grafana/k6-extension-registry
 &nbsp;
 
 > Extend or refactor, that is the question
+
+<!--
+
+k6 binary provisioning has new requirements for the registry.
+
+Some new properties are needed.
+
+Extension catalogs should be automatically generated from the registry.
+
+The ET team should take over ownership of the registry.
+
+Overall, the problems and new requirements made the refactor necessary.
+
+-->
 
 ---
 
@@ -86,6 +130,24 @@ https://github.com/grafana/k6-extension-registry
   categories:
     - data
 ```
+
+<!--
+
+This is how an entry looks like after the registry refactor.
+
+The registry is a first-class citizen with its own repository.
+
+YAML format is human friendly, compact and readable.
+
+The tier property has been corrected.
+
+The availability of the extension can be specified per product. The solution can be scaled to more products in the future.
+
+Only mandatory properties are registered. The other properties are collected automatically using the repository manager API.
+
+Extension catalogs are automatically generated from the registry and its subsets.
+
+-->
 
 ---
 
@@ -138,6 +200,12 @@ https://github.com/grafana/k6-extension-registry
 }
 ```
 
+<!-- 
+
+Here you can see how a generated registry entry looks like. The generation is done automatically from the source of the registry.
+
+-->
+
 ---
 
 ### after: bonus
@@ -150,3 +218,22 @@ https://github.com/grafana/k6-extension-registry
 - command line linter tool [grafana/k6lint](https://github.com/grafana/k6lint)
 - metadata from GitHub and GitLab repos
 - OpenAPI based service https://registry.k6.io
+
+<!--
+
+And some bonuses
+
+The k6registry tool, which generates the registry and catalog, can be used for custom registry/catalog maintenance.
+
+Compliance checks are also run automatically and their results are stored in the registry.
+
+And one of the greatest things: a compliance badge is created for each extension.
+
+Compliance checks are also available in the form of the k6lint command-line tool.
+
+Both GitHub and GitLab APIs are supported for collecting repository metadata.
+
+Finally, an unusual solution: the registry, subsets of the registry, the catalogs generated from them, and the compliance badges are available in an OpenAPI-based service. The specialty of this service is that it is provided by GitHub Pages.
+
+
+-->
