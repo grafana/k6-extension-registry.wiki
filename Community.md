@@ -23,6 +23,7 @@ Name | Description
 [xk6-httpagg](https://github.com/gpiechnik2/xk6-httpagg) | Aggregate HTTP requests into an HTML report
 [xk6-smtp](https://github.com/gpiechnik2/xk6-smtp) | Use SMTP protocol to send emails
 [xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
+[xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client

@@ -35,6 +35,7 @@ Repository | Description
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) | Export k6 results in OpenTelemetry format
 [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
+[grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
 [grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
