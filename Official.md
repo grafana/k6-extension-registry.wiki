@@ -14,6 +14,7 @@ Name | Description | Availability
 [xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka | oss 
 [xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) | Export k6 results in OpenTelemetry format | oss 
 [xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB | oss 
+[xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring | synthetic 
 [xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | oss 
 [xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH | oss cloud 
 
