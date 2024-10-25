@@ -13,4 +13,3 @@
 ### Extensions by Type
   - [[JavaScript|JavaScript]]
   - [[Output|Output]]
-
