@@ -1,6 +1,6 @@
 **Welcome to the k6 Extension Registry wiki!**
 
-*Various reports on the availability of extensions can be found here.*
+*Various reports on the availability of [Grafana k6 extensions](https://grafana.com/docs/k6/latest/extensions/) can be found here.*
 
 The content of the wiki is generated automatically, so it is consistent with the state of the current registry.
 

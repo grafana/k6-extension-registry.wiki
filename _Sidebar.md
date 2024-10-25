@@ -1,5 +1,9 @@
 ### [[Home|Home]]
 
+### Extensions by Type
+  - [[JavaScript|JavaScript]]
+  - [[Output|Output]]
+
 ### Extensions by Product
   - [[Grafana Cloud k6|Grafana Cloud k6]]
   - [[Synthetic Monitoring|Synthetic Monitoring]]
