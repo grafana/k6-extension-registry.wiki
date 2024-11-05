@@ -4,5 +4,8 @@ Name | Description
 -----|------------
 [xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
+[xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support
+[xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support
+[xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support
 [xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 
