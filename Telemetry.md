@@ -6,7 +6,7 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 
 ```mermaid
 pie showData 
-"A" : 19
+"A" : 20
 "B" : 4
 "C" : 44
 "D" : 4
@@ -17,7 +17,7 @@ pie showData
 
 Metric | Description | Value
 -------|-------|------------
-registry_grade_a_count | Number of A-grade extensions | 19
+registry_grade_a_count | Number of A-grade extensions | 20
 registry_grade_b_count | Number of B-grade extensions | 4
 registry_grade_c_count | Number of C-grade extensions | 44
 registry_grade_d_count | Number of D-grade extensions | 4
@@ -60,18 +60,18 @@ Metrics by support. Unofficial extensions are actually community-supported exten
 
 ```mermaid
 pie showData
-"community" : 54
+"community" : 55
 "official" : 18
-"unofficial" : 6
+"unofficial" : 7
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-registry_tier_community_count | Number of extension in the community' tier | 54
+registry_tier_community_count | Number of extension in the community' tier | 55
 registry_tier_official_count | Number of extensions in the 'official' tier | 18
-registry_tier_unofficial_count | Number of unofficial extensions | 6
+registry_tier_unofficial_count | Number of unofficial extensions | 7
 
 
 </div>
@@ -83,7 +83,7 @@ Metrics by product. Since an extension may be supported in several products, the
 ```mermaid
 pie showData
 "Grafana Cloud k6" : 4
-"Grafana k6" : 71
+"Grafana k6" : 72
 "Synthetic Monitoring" : 2
 ```
 
@@ -92,7 +92,7 @@ pie showData
 Metric | Description | Value
 -------|-------|------------
 registry_product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4
-registry_product_oss_count | Number of extensions available in Grafana k6 | 71
+registry_product_oss_count | Number of extensions available in Grafana k6 | 72
 registry_product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2
 
 
@@ -106,7 +106,7 @@ Metrics by extension category. Since an extension can belong to several categori
 pie showData
 "authentication" : 2
 "browser" : 1
-"data" : 23
+"data" : 24
 "kubernetes" : 2
 "messaging" : 11
 "misc" : 16
@@ -121,7 +121,7 @@ Metric | Description | Value
 -------|-------|------------
 registry_category_authentication_count | Number of extensions in the 'authentication' category | 2
 registry_category_browser_count | Number of extensions in the 'browser' category | 1
-registry_category_data_count | Number of extensions in the 'data' category | 23
+registry_category_data_count | Number of extensions in the 'data' category | 24
 registry_category_kubernetes_count | Number of extensions in the 'kubernetes' category | 2
 registry_category_messaging_count | Number of extensions in the 'messaging' category | 11
 registry_category_misc_count | Number of extensions in the 'misc' category | 16
@@ -138,7 +138,7 @@ Metrics by extension type. Since an extension can implement both JavaScript and 
 
 ```mermaid
 pie showData
-"javascript" : 57
+"javascript" : 58
 "output" : 16
 ```
 
@@ -146,7 +146,7 @@ pie showData
 
 Metric | Description | Value
 -------|-------|------------
-registry_type_javascript_count | Number of JavaScript extension | 57
+registry_type_javascript_count | Number of JavaScript extension | 58
 registry_type_output_count | Number of Output extension | 16
 
 
@@ -162,7 +162,7 @@ Metric | Description | Value
 -------|-------|------------
 registry_category_authentication_count | Number of extensions in the 'authentication' category | 2 
 registry_category_browser_count | Number of extensions in the 'browser' category | 1 
-registry_category_data_count | Number of extensions in the 'data' category | 23 
+registry_category_data_count | Number of extensions in the 'data' category | 24 
 registry_category_kubernetes_count | Number of extensions in the 'kubernetes' category | 2 
 registry_category_messaging_count | Number of extensions in the 'messaging' category | 11 
 registry_category_misc_count | Number of extensions in the 'misc' category | 16 
@@ -170,8 +170,8 @@ registry_category_observability_count | Number of extensions in the 'observabili
 registry_category_protocol_count | Number of extensions in the 'protocol' category | 10 
 registry_category_reporting_count | Number of extensions in the 'reporting' category | 13 
 registry_cgo_count | Number of extensions requiring cgo | 1 
-registry_extension_count | The total number of extensions | 72 
-registry_grade_a_count | Number of A-grade extensions | 19 
+registry_extension_count | The total number of extensions | 73 
+registry_grade_a_count | Number of A-grade extensions | 20 
 registry_grade_b_count | Number of B-grade extensions | 4 
 registry_grade_c_count | Number of C-grade extensions | 44 
 registry_grade_d_count | Number of D-grade extensions | 4 
@@ -183,12 +183,12 @@ registry_issue_replace_count | Number of extensions with replace directive in go
 registry_issue_smoke_count | Number of extensions without smoke test script | 51 
 registry_issue_types_count | Number of extensions without API declaration file | 44 
 registry_product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4 
-registry_product_oss_count | Number of extensions available in Grafana k6 | 71 
+registry_product_oss_count | Number of extensions available in Grafana k6 | 72 
 registry_product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2 
-registry_tier_community_count | Number of extension in the community' tier | 54 
+registry_tier_community_count | Number of extension in the community' tier | 55 
 registry_tier_official_count | Number of extensions in the 'official' tier | 18 
-registry_tier_unofficial_count | Number of unofficial extensions | 6 
-registry_type_javascript_count | Number of JavaScript extension | 57 
+registry_tier_unofficial_count | Number of unofficial extensions | 7 
+registry_type_javascript_count | Number of JavaScript extension | 58 
 registry_type_output_count | Number of Output extension | 16 
 
 
