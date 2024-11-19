@@ -48,11 +48,9 @@ Name | Description
 [pmalhaire/xk6-mqtt](https://github.com/pmalhaire/xk6-mqtt) | MQTT extension
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
 [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | Encrypt and decrypt Ansible Vault
-[szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | Embed k6chaijs into the k6 binary
 [szkiba/xk6-csv](https://github.com/szkiba/xk6-csv) | Parse CSV values
 [szkiba/xk6-dotenv](https://github.com/szkiba/xk6-dotenv) | Load env vars from a .env file
 [szkiba/xk6-g0](https://github.com/szkiba/xk6-g0) | Write k6 tests in golang
-[szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | Mock HTTP(S) servers
 [szkiba/xk6-toml](https://github.com/szkiba/xk6-toml) | Encode and decode TOML values
 [szkiba/xk6-yaml](https://github.com/szkiba/xk6-yaml) | Encode and decode YAML values
 [thmshmm/xk6-opentelemetry](https://github.com/thmshmm/xk6-opentelemetry) | Generate OpenTelemetry signals from k6 tests

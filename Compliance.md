@@ -77,11 +77,9 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/skibum55/xk6-git/grade.svg) [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | smoke examples types   | Clone Git repositories from tests
 ![grade C](https://registry.k6.io/module/github.com/szkiba/xk6-ansible-vault/grade.svg) [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | smoke examples   | Encrypt and decrypt Ansible Vault
 ![grade A](https://registry.k6.io/module/github.com/szkiba/xk6-cache/grade.svg) [szkiba/xk6-cache](https://github.com/szkiba/xk6-cache) |  🎉  | Enable vendoring remote HTTP modules to a single source-control-friendly file
-![grade D](https://registry.k6.io/module/github.com/szkiba/xk6-chai/grade.svg) [szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | build smoke examples types   | Embed k6chaijs into the k6 binary
 ![grade C](https://registry.k6.io/module/github.com/szkiba/xk6-csv/grade.svg) [szkiba/xk6-csv](https://github.com/szkiba/xk6-csv) | smoke examples   | Parse CSV values
 ![grade A](https://registry.k6.io/module/github.com/szkiba/xk6-dotenv/grade.svg) [szkiba/xk6-dotenv](https://github.com/szkiba/xk6-dotenv) |  🎉  | Load env vars from a .env file
 ![grade C](https://registry.k6.io/module/github.com/szkiba/xk6-g0/grade.svg) [szkiba/xk6-g0](https://github.com/szkiba/xk6-g0) | smoke examples types   | Write k6 tests in golang
-![grade D](https://registry.k6.io/module/github.com/szkiba/xk6-mock/grade.svg) [szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | build smoke examples types   | Mock HTTP(S) servers
 ![grade A](https://registry.k6.io/module/github.com/szkiba/xk6-output-plugin/grade.svg) [szkiba/xk6-output-plugin](https://github.com/szkiba/xk6-output-plugin) |  🎉  | Dynamic output extension using your favorite programming language
 ![grade A](https://registry.k6.io/module/github.com/szkiba/xk6-prometheus/grade.svg) [szkiba/xk6-prometheus](https://github.com/szkiba/xk6-prometheus) |  🎉  | Prometheus HTTP exporter for k6
 ![grade C](https://registry.k6.io/module/github.com/szkiba/xk6-toml/grade.svg) [szkiba/xk6-toml](https://github.com/szkiba/xk6-toml) | smoke examples   | Encode and decode TOML values

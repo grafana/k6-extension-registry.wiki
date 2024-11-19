@@ -59,11 +59,9 @@ Repository | Description
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
 [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | Encrypt and decrypt Ansible Vault
 [szkiba/xk6-cache](https://github.com/szkiba/xk6-cache) | Enable vendoring remote HTTP modules to a single source-control-friendly file
-[szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | Embed k6chaijs into the k6 binary
 [szkiba/xk6-csv](https://github.com/szkiba/xk6-csv) | Parse CSV values
 [szkiba/xk6-dotenv](https://github.com/szkiba/xk6-dotenv) | Load env vars from a .env file
 [szkiba/xk6-g0](https://github.com/szkiba/xk6-g0) | Write k6 tests in golang
-[szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | Mock HTTP(S) servers
 [szkiba/xk6-output-plugin](https://github.com/szkiba/xk6-output-plugin) | Dynamic output extension using your favorite programming language
 [szkiba/xk6-prometheus](https://github.com/szkiba/xk6-prometheus) | Prometheus HTTP exporter for k6
 [szkiba/xk6-toml](https://github.com/szkiba/xk6-toml) | Encode and decode TOML values

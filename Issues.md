@@ -8,8 +8,6 @@ Repository | Description
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
-[szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | Embed k6chaijs into the k6 binary
-[szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | Mock HTTP(S) servers
 
 
 ## examples
@@ -27,10 +25,8 @@ Repository | Description
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
 [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | Encrypt and decrypt Ansible Vault
-[szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | Embed k6chaijs into the k6 binary
 [szkiba/xk6-csv](https://github.com/szkiba/xk6-csv) | Parse CSV values
 [szkiba/xk6-g0](https://github.com/szkiba/xk6-g0) | Write k6 tests in golang
-[szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | Mock HTTP(S) servers
 [szkiba/xk6-toml](https://github.com/szkiba/xk6-toml) | Encode and decode TOML values
 [szkiba/xk6-yaml](https://github.com/szkiba/xk6-yaml) | Encode and decode YAML values
 
@@ -91,10 +87,8 @@ Repository | Description
 [pmalhaire/xk6-mqtt](https://github.com/pmalhaire/xk6-mqtt) | MQTT extension
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
 [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | Encrypt and decrypt Ansible Vault
-[szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | Embed k6chaijs into the k6 binary
 [szkiba/xk6-csv](https://github.com/szkiba/xk6-csv) | Parse CSV values
 [szkiba/xk6-g0](https://github.com/szkiba/xk6-g0) | Write k6 tests in golang
-[szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | Mock HTTP(S) servers
 [szkiba/xk6-toml](https://github.com/szkiba/xk6-toml) | Encode and decode TOML values
 [szkiba/xk6-yaml](https://github.com/szkiba/xk6-yaml) | Encode and decode YAML values
 [thmshmm/xk6-opentelemetry](https://github.com/thmshmm/xk6-opentelemetry) | Generate OpenTelemetry signals from k6 tests
@@ -144,9 +138,7 @@ Repository | Description
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event
 [pmalhaire/xk6-mqtt](https://github.com/pmalhaire/xk6-mqtt) | MQTT extension
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
-[szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | Embed k6chaijs into the k6 binary
 [szkiba/xk6-g0](https://github.com/szkiba/xk6-g0) | Write k6 tests in golang
-[szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | Mock HTTP(S) servers
 [thmshmm/xk6-opentelemetry](https://github.com/thmshmm/xk6-opentelemetry) | Generate OpenTelemetry signals from k6 tests
 [thotasrinath/xk6-couchbase](https://github.com/thotasrinath/xk6-couchbase) | Load-test Couchbase no-SQL databases
 [tmieulet/xk6-cognito](https://github.com/tmieulet/xk6-cognito) | Get a cognito access token using USER_SRP_AUTH flow
