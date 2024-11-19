@@ -3,6 +3,10 @@ Set of k6 extensions developed by Grafana, but not officially supported.
 Name | Description
 -----|------------
 [xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
+[xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
+[xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
+[xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
+[xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
 [xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support
 [xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support

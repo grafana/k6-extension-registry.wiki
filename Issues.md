@@ -20,7 +20,6 @@ Repository | Description
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
-[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
 
 ## examples
 The following JavaScript extensions do not have examples in the `examples` folder.

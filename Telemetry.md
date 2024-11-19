@@ -33,7 +33,7 @@ Metrics by extension compliance issues. Since an extension may have several comp
 ```mermaid
 pie showData title 
 "build" : 5
-"codeowners" : 5
+"codeowners" : 4
 "examples" : 16
 "replace" : 2
 "smoke" : 51
@@ -45,7 +45,7 @@ pie showData title
 Metric | Description | Value
 -------|-------|------------
 registry_issue_build_count | Number of extensions not buildable with the latest k6 version | 5
-registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 5
+registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 4
 registry_issue_examples_count | Number of extensions without examples directory | 16
 registry_issue_replace_count | Number of extensions with replace directive in go.mod | 2
 registry_issue_smoke_count | Number of extensions without smoke test script | 51
@@ -60,18 +60,18 @@ Metrics by support. Unofficial extensions are actually community-supported exten
 
 ```mermaid
 pie showData
-"community" : 55
-"official" : 18
-"unofficial" : 7
+"community" : 59
+"official" : 14
+"unofficial" : 11
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-registry_tier_community_count | Number of extension in the community' tier | 55
-registry_tier_official_count | Number of extensions in the 'official' tier | 18
-registry_tier_unofficial_count | Number of unofficial extensions | 7
+registry_tier_community_count | Number of extension in the community' tier | 59
+registry_tier_official_count | Number of extensions in the 'official' tier | 14
+registry_tier_unofficial_count | Number of unofficial extensions | 11
 
 
 </div>
@@ -177,7 +177,7 @@ registry_grade_c_count | Number of C-grade extensions | 44
 registry_grade_d_count | Number of D-grade extensions | 4 
 registry_grade_e_count | Number of E-grade extensions | 1 
 registry_issue_build_count | Number of extensions not buildable with the latest k6 version | 5 
-registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 5 
+registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 4 
 registry_issue_examples_count | Number of extensions without examples directory | 16 
 registry_issue_replace_count | Number of extensions with replace directive in go.mod | 2 
 registry_issue_smoke_count | Number of extensions without smoke test script | 51 
@@ -185,9 +185,9 @@ registry_issue_types_count | Number of extensions without API declaration file |
 registry_product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4 
 registry_product_oss_count | Number of extensions available in Grafana k6 | 72 
 registry_product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2 
-registry_tier_community_count | Number of extension in the community' tier | 55 
-registry_tier_official_count | Number of extensions in the 'official' tier | 18 
-registry_tier_unofficial_count | Number of unofficial extensions | 7 
+registry_tier_community_count | Number of extension in the community' tier | 59 
+registry_tier_official_count | Number of extensions in the 'official' tier | 14 
+registry_tier_unofficial_count | Number of unofficial extensions | 11 
 registry_type_javascript_count | Number of JavaScript extension | 58 
 registry_type_output_count | Number of Output extension | 16 
 
