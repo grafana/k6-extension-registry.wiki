@@ -6,8 +6,8 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 
 ```mermaid
 pie showData 
-"A" : 20
-"B" : 4
+"A" : 22
+"B" : 2
 "C" : 44
 "D" : 4
 "E" : 1
@@ -17,8 +17,8 @@ pie showData
 
 Metric | Description | Value
 -------|-------|------------
-registry_grade_a_count | Number of A-grade extensions | 20
-registry_grade_b_count | Number of B-grade extensions | 4
+registry_grade_a_count | Number of A-grade extensions | 22
+registry_grade_b_count | Number of B-grade extensions | 2
 registry_grade_c_count | Number of C-grade extensions | 44
 registry_grade_d_count | Number of D-grade extensions | 4
 registry_grade_e_count | Number of E-grade extensions | 1
@@ -33,7 +33,7 @@ Metrics by extension compliance issues. Since an extension may have several comp
 ```mermaid
 pie showData title 
 "build" : 5
-"codeowners" : 4
+"codeowners" : 1
 "examples" : 16
 "replace" : 2
 "smoke" : 51
@@ -45,7 +45,7 @@ pie showData title
 Metric | Description | Value
 -------|-------|------------
 registry_issue_build_count | Number of extensions not buildable with the latest k6 version | 5
-registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 4
+registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 1
 registry_issue_examples_count | Number of extensions without examples directory | 16
 registry_issue_replace_count | Number of extensions with replace directive in go.mod | 2
 registry_issue_smoke_count | Number of extensions without smoke test script | 51
@@ -171,13 +171,13 @@ registry_category_protocol_count | Number of extensions in the 'protocol' catego
 registry_category_reporting_count | Number of extensions in the 'reporting' category | 13 
 registry_cgo_count | Number of extensions requiring cgo | 1 
 registry_extension_count | The total number of extensions | 73 
-registry_grade_a_count | Number of A-grade extensions | 20 
-registry_grade_b_count | Number of B-grade extensions | 4 
+registry_grade_a_count | Number of A-grade extensions | 22 
+registry_grade_b_count | Number of B-grade extensions | 2 
 registry_grade_c_count | Number of C-grade extensions | 44 
 registry_grade_d_count | Number of D-grade extensions | 4 
 registry_grade_e_count | Number of E-grade extensions | 1 
 registry_issue_build_count | Number of extensions not buildable with the latest k6 version | 5 
-registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 4 
+registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 1 
 registry_issue_examples_count | Number of extensions without examples directory | 16 
 registry_issue_replace_count | Number of extensions with replace directive in go.mod | 2 
 registry_issue_smoke_count | Number of extensions without smoke test script | 51 

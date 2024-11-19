@@ -47,11 +47,11 @@ Repository | Issues | Description
 ![grade B](https://registry.k6.io/module/github.com/grafana/xk6-faker/grade.svg) [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | smoke   | Generate random fake data
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-kubernetes/grade.svg) [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | smoke types   | Interact with Kubernetes clusters
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types codeowners   | Client for load testing Loki
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-notification/grade.svg) [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | smoke types codeowners   | Create notifications
+![grade C](https://registry.k6.io/module/github.com/grafana/xk6-notification/grade.svg) [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | smoke types   | Create notifications
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-influxdb/grade.svg) [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) |  🎉  | Export results to InfluxDB v2
-![grade B](https://registry.k6.io/module/github.com/grafana/xk6-output-kafka/grade.svg) [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | codeowners   | Export k6 results in real-time to Kafka
+![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-kafka/grade.svg) [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) |  🎉  | Export k6 results in real-time to Kafka
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-opentelemetry/grade.svg) [grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) |  🎉  | Export k6 results in OpenTelemetry format
-![grade B](https://registry.k6.io/module/github.com/grafana/xk6-output-timescaledb/grade.svg) [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | codeowners   | Export k6 results to TimescaleDB
+![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-timescaledb/grade.svg) [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) |  🎉  | Export k6 results to TimescaleDB
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-python/grade.svg) [grafana/xk6-python](https://github.com/grafana/xk6-python) | smoke types   | Write k6 tests in Python
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-sm/grade.svg) [grafana/xk6-sm](https://github.com/grafana/xk6-sm) | smoke examples types   | Output extension for Synthetic Monitoring
 ![grade B](https://registry.k6.io/module/github.com/grafana/xk6-sql/grade.svg) [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | smoke   | Load-test SQL Servers
