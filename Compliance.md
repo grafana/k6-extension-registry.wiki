@@ -46,7 +46,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-exec/grade.svg) [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | smoke types   | Run external commands
 ![grade B](https://registry.k6.io/module/github.com/grafana/xk6-faker/grade.svg) [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | smoke   | Generate random fake data
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-kubernetes/grade.svg) [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | smoke types   | Interact with Kubernetes clusters
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types codeowners   | Client for load testing Loki
+![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types   | Client for load testing Loki
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-notification/grade.svg) [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | smoke types   | Create notifications
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-influxdb/grade.svg) [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) |  🎉  | Export results to InfluxDB v2
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-kafka/grade.svg) [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) |  🎉  | Export k6 results in real-time to Kafka

@@ -11,12 +11,6 @@ Repository | Description
 [szkiba/xk6-chai](https://github.com/szkiba/xk6-chai) | Embed k6chaijs into the k6 binary
 [szkiba/xk6-mock](https://github.com/szkiba/xk6-mock) | Mock HTTP(S) servers
 
-## codeowners
-The following official extensions do not have a `CODEOWNERS` file.
-
-Repository | Description
------------|------------
-[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
 
 ## examples
 The following JavaScript extensions do not have examples in the `examples` folder.

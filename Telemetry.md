@@ -33,7 +33,6 @@ Metrics by extension compliance issues. Since an extension may have several comp
 ```mermaid
 pie showData title 
 "build" : 5
-"codeowners" : 1
 "examples" : 16
 "replace" : 2
 "smoke" : 51
@@ -45,7 +44,6 @@ pie showData title
 Metric | Description | Value
 -------|-------|------------
 registry_issue_build_count | Number of extensions not buildable with the latest k6 version | 5
-registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 1
 registry_issue_examples_count | Number of extensions without examples directory | 16
 registry_issue_replace_count | Number of extensions with replace directive in go.mod | 2
 registry_issue_smoke_count | Number of extensions without smoke test script | 51
@@ -177,7 +175,6 @@ registry_grade_c_count | Number of C-grade extensions | 44
 registry_grade_d_count | Number of D-grade extensions | 4 
 registry_grade_e_count | Number of E-grade extensions | 1 
 registry_issue_build_count | Number of extensions not buildable with the latest k6 version | 5 
-registry_issue_codeowners_count | Number of extensions without CODEOWNERS file | 1 
 registry_issue_examples_count | Number of extensions without examples directory | 16 
 registry_issue_replace_count | Number of extensions with replace directive in go.mod | 2 
 registry_issue_smoke_count | Number of extensions without smoke test script | 51 
