@@ -14,6 +14,9 @@ All official extensions should have a compliance grade of A.
 
 Grade | Count
 ------|------
+A | 6
+B | 2
+C | 6
 
 
 ### No Issues: 43%

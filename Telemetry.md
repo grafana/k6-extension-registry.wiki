@@ -6,6 +6,11 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 
 ```mermaid
 pie showData 
+"A" : 22
+"B" : 2
+"C" : 44
+"D" : 2
+"E" : 1
 ```
 
 <div align="center">
@@ -22,12 +27,22 @@ Metrics by extension compliance issues. Since an extension may have several comp
 
 ```mermaid
 pie showData title 
+"build" : 3
+"examples" : 14
+"replace" : 2
+"smoke" : 49
+"types" : 42
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
+issue_build_count | Number of extensions not buildable with the latest k6 version | 3
+issue_examples_count | Number of extensions without examples directory | 14
+issue_replace_count | Number of extensions with replace directive in go.mod | 2
+issue_smoke_count | Number of extensions without smoke test script | 49
+issue_types_count | Number of extensions without API declaration file | 42
 
 
 </div>
@@ -38,12 +53,18 @@ Metrics by support. Unofficial extensions are actually community-supported exten
 
 ```mermaid
 pie showData
+"community" : 57
+"official" : 14
+"unofficial" : 11
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
+tier_community_count | Number of extension in the community' tier | 57
+tier_official_count | Number of extensions in the 'official' tier | 14
+tier_unofficial_count | Number of unofficial extensions | 11
 
 
 </div>
@@ -54,12 +75,18 @@ Metrics by product. Since an extension may be supported in several products, the
 
 ```mermaid
 pie showData
+"Grafana Cloud k6" : 4
+"Grafana k6" : 70
+"Synthetic Monitoring" : 2
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
+product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4
+product_oss_count | Number of extensions available in Grafana k6 | 70
+product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2
 
 
 </div>
@@ -70,12 +97,30 @@ Metrics by extension category. Since an extension can belong to several categori
 
 ```mermaid
 pie showData
+"authentication" : 2
+"browser" : 1
+"data" : 24
+"kubernetes" : 2
+"messaging" : 11
+"misc" : 14
+"observability" : 12
+"protocol" : 10
+"reporting" : 13
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
+category_authentication_count | Number of extensions in the 'authentication' category | 2
+category_browser_count | Number of extensions in the 'browser' category | 1
+category_data_count | Number of extensions in the 'data' category | 24
+category_kubernetes_count | Number of extensions in the 'kubernetes' category | 2
+category_messaging_count | Number of extensions in the 'messaging' category | 11
+category_misc_count | Number of extensions in the 'misc' category | 14
+category_observability_count | Number of extensions in the 'observability' category | 12
+category_protocol_count | Number of extensions in the 'protocol' category | 10
+category_reporting_count | Number of extensions in the 'reporting' category | 13
 
 
 </div>
@@ -86,12 +131,16 @@ Metrics by extension type. Since an extension can implement both JavaScript and 
 
 ```mermaid
 pie showData
+"javascript" : 56
+"output" : 16
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
+type_javascript_count | Number of JavaScript extension | 56
+type_output_count | Number of Output extension | 16
 
 
 </div>
