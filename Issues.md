@@ -68,13 +68,11 @@ Repository | Description
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | Run external commands
-[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate random fake data
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [grafana/xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring
-[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
 [grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol

@@ -44,7 +44,7 @@ Repository | Issues | Description
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-dashboard/grade.svg) [grafana/xk6-dashboard](https://github.com/grafana/xk6-dashboard) |  🎉  | Create a web-based metrics dashboard
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-disruptor/grade.svg) [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | smoke examples types   | Inject faults to test 💣
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-exec/grade.svg) [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | smoke types   | Run external commands
-![grade B](https://registry.k6.io/module/github.com/grafana/xk6-faker/grade.svg) [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | smoke   | Generate random fake data
+![grade A](https://registry.k6.io/module/github.com/grafana/xk6-faker/grade.svg) [grafana/xk6-faker](https://github.com/grafana/xk6-faker) |  🎉  | Generate random fake data
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-kubernetes/grade.svg) [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | smoke types   | Interact with Kubernetes clusters
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types   | Client for load testing Loki
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-notification/grade.svg) [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | smoke types   | Create notifications
@@ -54,7 +54,7 @@ Repository | Issues | Description
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-timescaledb/grade.svg) [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) |  🎉  | Export k6 results to TimescaleDB
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-python/grade.svg) [grafana/xk6-python](https://github.com/grafana/xk6-python) | smoke types   | Write k6 tests in Python
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-sm/grade.svg) [grafana/xk6-sm](https://github.com/grafana/xk6-sm) | smoke examples types   | Output extension for Synthetic Monitoring
-![grade B](https://registry.k6.io/module/github.com/grafana/xk6-sql/grade.svg) [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | smoke   | Load-test SQL Servers
+![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql/grade.svg) [grafana/xk6-sql](https://github.com/grafana/xk6-sql) |  🎉  | Load-test SQL Servers
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-azuresql/grade.svg) [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) |  🎉  | xk6-sql driver extension for Microsoft Azure SQL database support
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-clickhouse/grade.svg) [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) |  🎉  | xk6-sql driver extension for ClickHouse database support
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-mysql/grade.svg) [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) |  🎉  | xk6-sql driver extension for MySQL database support

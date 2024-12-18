@@ -6,8 +6,7 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 
 ```mermaid
 pie showData 
-"A" : 22
-"B" : 2
+"A" : 24
 "C" : 44
 "D" : 2
 "E" : 1
@@ -30,7 +29,7 @@ pie showData title
 "build" : 3
 "examples" : 14
 "replace" : 2
-"smoke" : 49
+"smoke" : 47
 "types" : 42
 ```
 
@@ -41,7 +40,7 @@ Metric | Description | Value
 issue_build_count | Number of extensions not buildable with the latest k6 version | 3
 issue_examples_count | Number of extensions without examples directory | 14
 issue_replace_count | Number of extensions with replace directive in go.mod | 2
-issue_smoke_count | Number of extensions without smoke test script | 49
+issue_smoke_count | Number of extensions without smoke test script | 47
 issue_types_count | Number of extensions without API declaration file | 42
 
 
@@ -164,15 +163,14 @@ category_protocol_count | Number of extensions in the 'protocol' category | 10
 category_reporting_count | Number of extensions in the 'reporting' category | 13 
 cgo_count | Number of extensions requiring cgo | 1 
 extension_count | The total number of extensions | 71 
-grade_a_count | Number of A-grade extensions | 22 
-grade_b_count | Number of B-grade extensions | 2 
+grade_a_count | Number of A-grade extensions | 24 
 grade_c_count | Number of C-grade extensions | 44 
 grade_d_count | Number of D-grade extensions | 2 
 grade_e_count | Number of E-grade extensions | 1 
 issue_build_count | Number of extensions not buildable with the latest k6 version | 3 
 issue_examples_count | Number of extensions without examples directory | 14 
 issue_replace_count | Number of extensions with replace directive in go.mod | 2 
-issue_smoke_count | Number of extensions without smoke test script | 49 
+issue_smoke_count | Number of extensions without smoke test script | 47 
 issue_types_count | Number of extensions without API declaration file | 42 
 product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4 
 product_oss_count | Number of extensions available in Grafana k6 | 70 
