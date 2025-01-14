@@ -20,7 +20,6 @@ Repository | Description
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
-[grafana/xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
@@ -72,7 +71,6 @@ Repository | Description
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
-[grafana/xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
 [grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
@@ -125,7 +123,6 @@ Repository | Description
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
-[grafana/xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
 [grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
