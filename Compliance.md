@@ -53,6 +53,7 @@ Repository | Issues | Description
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-opentelemetry/grade.svg) [grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) |  🎉  | Export k6 results in OpenTelemetry format
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-timescaledb/grade.svg) [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) |  🎉  | Export k6 results to TimescaleDB
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-python/grade.svg) [grafana/xk6-python](https://github.com/grafana/xk6-python) | smoke types   | Write k6 tests in Python
+![grade A](https://registry.k6.io/module/github.com/grafana/xk6-crawler/grade.svg) [grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) |  🎉  | Web crawler API for k6
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sm/grade.svg) [grafana/xk6-sm](https://github.com/grafana/xk6-sm) |  🎉  | Output extension for Synthetic Monitoring
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql/grade.svg) [grafana/xk6-sql](https://github.com/grafana/xk6-sql) |  🎉  | Load-test SQL Servers
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-azuresql/grade.svg) [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) |  🎉  | xk6-sql driver extension for Microsoft Azure SQL database support

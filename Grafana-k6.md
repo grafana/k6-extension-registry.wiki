@@ -36,6 +36,7 @@ Repository | Description
 [grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) | Export k6 results in OpenTelemetry format
 [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
+[grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) | Web crawler API for k6
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
 [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support
 [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support
