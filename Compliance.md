@@ -42,7 +42,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-prometheus-remote/grade.svg) [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | smoke types   | Test Prometheus Remote Write performance
 ![grade E](https://registry.k6.io/module/github.com/grafana/xk6-client-tracing/grade.svg) [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | replace build smoke examples types   | Client for load testing distributed tracing backends
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-dashboard/grade.svg) [grafana/xk6-dashboard](https://github.com/grafana/xk6-dashboard) |  🎉  | Create a web-based metrics dashboard
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-disruptor/grade.svg) [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | smoke examples types   | Inject faults to test 💣
+![grade D](https://registry.k6.io/module/github.com/grafana/xk6-disruptor/grade.svg) [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | build smoke examples types   | Inject faults to test 💣
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-exec/grade.svg) [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | smoke types   | Run external commands
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-faker/grade.svg) [grafana/xk6-faker](https://github.com/grafana/xk6-faker) |  🎉  | Generate random fake data
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-kubernetes/grade.svg) [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | smoke types   | Interact with Kubernetes clusters
