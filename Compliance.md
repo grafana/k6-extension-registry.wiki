@@ -49,8 +49,8 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types   | Client for load testing Loki
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-notification/grade.svg) [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | smoke types   | Create notifications
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-influxdb/grade.svg) [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) |  🎉  | Export results to InfluxDB v2
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-kafka/grade.svg) [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) |  🎉  | Export k6 results in real-time to Kafka
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-opentelemetry/grade.svg) [grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) |  🎉  | Export k6 results in OpenTelemetry format
+![grade D](https://registry.k6.io/module/github.com/grafana/xk6-output-kafka/grade.svg) [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | build smoke examples types   | Export k6 results in real-time to Kafka
+![grade D](https://registry.k6.io/module/github.com/grafana/xk6-output-opentelemetry/grade.svg) [grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) | build smoke examples types   | Export k6 results in OpenTelemetry format
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-timescaledb/grade.svg) [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) |  🎉  | Export k6 results to TimescaleDB
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-python/grade.svg) [grafana/xk6-python](https://github.com/grafana/xk6-python) | smoke types   | Write k6 tests in Python
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-crawler/grade.svg) [grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) |  🎉  | Web crawler API for k6
@@ -73,7 +73,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/mostafa/xk6-kafka/grade.svg) [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | smoke examples   | Load test Apache Kafka. Includes support for Avro messages.
 ![grade C](https://registry.k6.io/module/github.com/nicholasvuono/xk6-playwright/grade.svg) [nicholasvuono/xk6-playwright](https://github.com/nicholasvuono/xk6-playwright) | smoke types   | Browser automation and end-to-end web testing using Playwright
 ![grade C](https://registry.k6.io/module/github.com/oleiade/xk6-kv/grade.svg) [oleiade/xk6-kv](https://github.com/oleiade/xk6-kv) | smoke types   | Share key-value data between VUs
-![grade C](https://registry.k6.io/module/github.com/phymbert/xk6-sse/grade.svg) [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | smoke types   | Server Sent Event
+![grade D](https://registry.k6.io/module/github.com/phymbert/xk6-sse/grade.svg) [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | build smoke examples types   | Server Sent Event
 ![grade C](https://registry.k6.io/module/github.com/pmalhaire/xk6-mqtt/grade.svg) [pmalhaire/xk6-mqtt](https://github.com/pmalhaire/xk6-mqtt) | smoke types   | MQTT extension
 ![grade C](https://registry.k6.io/module/github.com/skibum55/xk6-git/grade.svg) [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | smoke examples types   | Clone Git repositories from tests
 ![grade C](https://registry.k6.io/module/github.com/szkiba/xk6-ansible-vault/grade.svg) [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | smoke examples   | Encrypt and decrypt Ansible Vault

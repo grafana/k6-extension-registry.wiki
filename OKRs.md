@@ -7,27 +7,27 @@ Official extensions must meet all compliance requirements.
 
 ## Key Results
 
-### Grade: 64%
+### Grade: 57%
 
 All official extensions should have a compliance grade of A.
 
 
 Grade | Count
 ------|------
-A | 9
+A | 8
 B | 1
 C | 3
-D | 1
+D | 2
 
 
-### No Issues: 64%
+### No Issues: 57%
 
 Official extensions should not have compliance issues.
 
 
 Has Issues | No Issues
 -----------|----------
-5 | 9
+6 | 8
 
 
 
@@ -41,6 +41,7 @@ Name | Issues | Description
 ![grade D](https://registry.k6.io/module/github.com/grafana/xk6-disruptor/grade.svg) [xk6-disruptor](https://github.com/grafana/xk6-disruptor) | build smoke examples types   | Inject faults to test 💣
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-exec/grade.svg) [xk6-exec](https://github.com/grafana/xk6-exec) | smoke types   | Run external commands
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-kubernetes/grade.svg) [xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | smoke types   | Interact with Kubernetes clusters
+![grade D](https://registry.k6.io/module/github.com/grafana/xk6-output-opentelemetry/grade.svg) [xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) | build smoke examples types   | Export k6 results in OpenTelemetry format
 ![grade B](https://registry.k6.io/module/github.com/grafana/xk6-ssh/grade.svg) [xk6-ssh](https://github.com/grafana/xk6-ssh) | types   | SSH
 
 
