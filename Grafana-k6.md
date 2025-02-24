@@ -33,7 +33,6 @@ Repository | Description
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) | Export results to InfluxDB v2
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
-[grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) | Export k6 results in OpenTelemetry format
 [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) | Web crawler API for k6

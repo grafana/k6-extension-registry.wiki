@@ -8,7 +8,6 @@ Name | Description
 [grafana/xk6-dashboard](https://github.com/grafana/xk6-dashboard) | Create a web-based metrics dashboard
 [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) | Export results to InfluxDB v2
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
-[grafana/xk6-output-opentelemetry](https://github.com/grafana/xk6-output-opentelemetry) | Export k6 results in OpenTelemetry format
 [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
 [grafana/xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
