@@ -8,8 +8,8 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 pie showData 
 "A" : 24
 "B" : 1
-"C" : 40
-"D" : 5
+"C" : 41
+"D" : 4
 "E" : 1
 ```
 
@@ -27,7 +27,7 @@ Metrics by extension compliance issues. Since an extension may have several comp
 
 ```mermaid
 pie showData title 
-"build" : 6
+"build" : 5
 "examples" : 15
 "replace" : 2
 "smoke" : 46
@@ -38,7 +38,7 @@ pie showData title
 
 Metric | Description | Value
 -------|-------|------------
-issue_build_count | Number of extensions not buildable with the latest k6 version | 6
+issue_build_count | Number of extensions not buildable with the latest k6 version | 5
 issue_examples_count | Number of extensions without examples directory | 15
 issue_replace_count | Number of extensions with replace directive in go.mod | 2
 issue_smoke_count | Number of extensions without smoke test script | 46
@@ -166,10 +166,10 @@ cgo_count | Number of extensions requiring cgo | 1
 extension_count | The total number of extensions | 71 
 grade_a_count | Number of A-grade extensions | 24 
 grade_b_count | Number of B-grade extensions | 1 
-grade_c_count | Number of C-grade extensions | 40 
-grade_d_count | Number of D-grade extensions | 5 
+grade_c_count | Number of C-grade extensions | 41 
+grade_d_count | Number of D-grade extensions | 4 
 grade_e_count | Number of E-grade extensions | 1 
-issue_build_count | Number of extensions not buildable with the latest k6 version | 6 
+issue_build_count | Number of extensions not buildable with the latest k6 version | 5 
 issue_examples_count | Number of extensions without examples directory | 15 
 issue_replace_count | Number of extensions with replace directive in go.mod | 2 
 issue_smoke_count | Number of extensions without smoke test script | 46 

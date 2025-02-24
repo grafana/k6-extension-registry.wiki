@@ -7,7 +7,6 @@ Repository | Description
 -----------|------------
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
-[grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event
