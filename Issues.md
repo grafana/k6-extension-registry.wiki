@@ -9,7 +9,6 @@ Repository | Description
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
-[phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event
 
 
 ## examples
@@ -25,7 +24,6 @@ Repository | Description
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
-[phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
 [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | Encrypt and decrypt Ansible Vault
 [szkiba/xk6-csv](https://github.com/szkiba/xk6-csv) | Parse CSV values

@@ -72,7 +72,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/mostafa/xk6-kafka/grade.svg) [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | smoke examples   | Load test Apache Kafka. Includes support for Avro messages.
 ![grade C](https://registry.k6.io/module/github.com/nicholasvuono/xk6-playwright/grade.svg) [nicholasvuono/xk6-playwright](https://github.com/nicholasvuono/xk6-playwright) | smoke types   | Browser automation and end-to-end web testing using Playwright
 ![grade C](https://registry.k6.io/module/github.com/oleiade/xk6-kv/grade.svg) [oleiade/xk6-kv](https://github.com/oleiade/xk6-kv) | smoke types   | Share key-value data between VUs
-![grade D](https://registry.k6.io/module/github.com/phymbert/xk6-sse/grade.svg) [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | build smoke examples types   | Server Sent Event
+![grade C](https://registry.k6.io/module/github.com/phymbert/xk6-sse/grade.svg) [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | smoke types   | Server Sent Event
 ![grade C](https://registry.k6.io/module/github.com/pmalhaire/xk6-mqtt/grade.svg) [pmalhaire/xk6-mqtt](https://github.com/pmalhaire/xk6-mqtt) | smoke types   | MQTT extension
 ![grade C](https://registry.k6.io/module/github.com/skibum55/xk6-git/grade.svg) [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | smoke examples types   | Clone Git repositories from tests
 ![grade C](https://registry.k6.io/module/github.com/szkiba/xk6-ansible-vault/grade.svg) [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | smoke examples   | Encrypt and decrypt Ansible Vault
