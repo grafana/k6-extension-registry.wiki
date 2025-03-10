@@ -6,7 +6,6 @@ The following extensions are not buildable with the latest ([v0.57.0](https://gi
 Repository | Description
 -----------|------------
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
-[grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 
@@ -19,7 +18,6 @@ Repository | Description
 [JorTurFer/xk6-input-prometheus](https://github.com/JorTurFer/xk6-input-prometheus) | Enables real-time input from prometheus
 [deejiw/xk6-interpret](https://github.com/deejiw/xk6-interpret) | Interpret Go code
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
-[grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
@@ -40,7 +38,6 @@ There is a replace directive in the `go.mod` file of the extensions below.
 
 Repository | Description
 -----------|------------
-[grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
 
 ## smoke

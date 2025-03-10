@@ -40,7 +40,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/gpiechnik2/xk6-httpagg/grade.svg) [gpiechnik2/xk6-httpagg](https://github.com/gpiechnik2/xk6-httpagg) | smoke types   | Aggregate HTTP requests into an HTML report
 ![grade C](https://registry.k6.io/module/github.com/gpiechnik2/xk6-smtp/grade.svg) [gpiechnik2/xk6-smtp](https://github.com/gpiechnik2/xk6-smtp) | smoke types   | Use SMTP protocol to send emails
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-prometheus-remote/grade.svg) [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | smoke types   | Test Prometheus Remote Write performance
-![grade E](https://registry.k6.io/module/github.com/grafana/xk6-client-tracing/grade.svg) [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | replace build smoke examples types   | Client for load testing distributed tracing backends
+![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-tracing/grade.svg) [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | smoke types   | Client for load testing distributed tracing backends
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-dashboard/grade.svg) [grafana/xk6-dashboard](https://github.com/grafana/xk6-dashboard) |  🎉  | Create a web-based metrics dashboard
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-disruptor/grade.svg) [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | smoke examples types   | Inject faults to test 💣
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-exec/grade.svg) [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | smoke types   | Run external commands
