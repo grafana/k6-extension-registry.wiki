@@ -33,7 +33,6 @@ Name | Description
 [xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support
 [xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support
 [xk6-sql-driver-ramsql](https://github.com/grafana/xk6-sql-driver-ramsql) | xk6-sql driver extension for RamSQL database support
-[xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | Export results to AWS Timestream

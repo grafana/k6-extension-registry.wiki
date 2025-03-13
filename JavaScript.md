@@ -38,7 +38,6 @@ Name | Description
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support
 [grafana/xk6-sql-driver-ramsql](https://github.com/grafana/xk6-sql-driver-ramsql) | xk6-sql driver extension for RamSQL database support
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
-[grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [Maksimall89/xk6-telegram](https://github.com/Maksimall89/xk6-telegram) | Interact with Telegram Bots
 [martymarron/xk6-output-prometheus-pushgateway](https://github.com/martymarron/xk6-output-prometheus-pushgateway) | Export results to Prometheus pushgateway

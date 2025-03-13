@@ -45,7 +45,6 @@ Repository | Description
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support
 [grafana/xk6-sql-driver-ramsql](https://github.com/grafana/xk6-sql-driver-ramsql) | xk6-sql driver extension for RamSQL database support
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
-[grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | Export results to AWS Timestream

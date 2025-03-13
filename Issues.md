@@ -71,7 +71,6 @@ Repository | Description
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
-[grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [Maksimall89/xk6-telegram](https://github.com/Maksimall89/xk6-telegram) | Interact with Telegram Bots
@@ -124,7 +123,6 @@ Repository | Description
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
-[grafana/xk6-ts](https://github.com/grafana/xk6-ts) | Add TypeScript support for k6
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [Maksimall89/xk6-telegram](https://github.com/Maksimall89/xk6-telegram) | Interact with Telegram Bots
