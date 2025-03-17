@@ -27,6 +27,7 @@ Name | Description
 [xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
+[xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js
 [xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [xk6-crawler](https://github.com/grafana/xk6-crawler) | Web crawler API for k6
 [xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support

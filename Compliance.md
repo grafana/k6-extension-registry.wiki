@@ -51,6 +51,7 @@ Repository | Issues | Description
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-influxdb/grade.svg) [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) |  🎉  | Export results to InfluxDB v2
 ![grade D](https://registry.k6.io/module/github.com/grafana/xk6-output-kafka/grade.svg) [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | build smoke examples types   | Export k6 results in real-time to Kafka
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-timescaledb/grade.svg) [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) |  🎉  | Export k6 results to TimescaleDB
+![grade C](https://registry.k6.io/module/github.com/grafana/xk6-plugin/grade.svg) [grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | smoke types   | Create k6 plugins using JavaScript and Node.js
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-python/grade.svg) [grafana/xk6-python](https://github.com/grafana/xk6-python) | smoke types   | Write k6 tests in Python
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-crawler/grade.svg) [grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) |  🎉  | Web crawler API for k6
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sm/grade.svg) [grafana/xk6-sm](https://github.com/grafana/xk6-sm) |  🎉  | Output extension for Synthetic Monitoring

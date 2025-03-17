@@ -40,6 +40,7 @@ Repository | Description | Availability
 [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) | Export results to InfluxDB v2 | oss 
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka | oss 
 [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB | oss 
+[grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js | oss 
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python | oss 
 [grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) | Web crawler API for k6 | oss 
 [grafana/xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring | synthetic 
