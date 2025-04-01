@@ -38,7 +38,7 @@ There is a replace directive in the `go.mod` file of the extensions below.
 
 Repository | Description
 -----------|------------
-[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
+[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 
 ## smoke
 The following JavaScript extensions do not have a smoke test script (`smoke.js`, `smoke.test.js`, `smoke.ts`, `smoke.test.ts` file in the `test`, `tests`, `examples` or base directory).
@@ -62,12 +62,12 @@ Repository | Description
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [gpiechnik2/xk6-httpagg](https://github.com/gpiechnik2/xk6-httpagg) | Aggregate HTTP requests into an HTML report
 [gpiechnik2/xk6-smtp](https://github.com/gpiechnik2/xk6-smtp) | Use SMTP protocol to send emails
-[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write performance
+[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | Run external commands
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
-[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
+[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js
@@ -114,17 +114,17 @@ Repository | Description
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [gpiechnik2/xk6-httpagg](https://github.com/gpiechnik2/xk6-httpagg) | Aggregate HTTP requests into an HTML report
 [gpiechnik2/xk6-smtp](https://github.com/gpiechnik2/xk6-smtp) | Use SMTP protocol to send emails
-[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write performance
+[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | Run external commands
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
-[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
+[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
-[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
+[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [Maksimall89/xk6-telegram](https://github.com/Maksimall89/xk6-telegram) | Interact with Telegram Bots

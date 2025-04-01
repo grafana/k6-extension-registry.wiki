@@ -2,7 +2,7 @@ The following table lists the k6 extensions that can be used in [Synthetic Monit
 
 Name | Description
 -----|------------
-[xk6-faker](https://github.com/grafana/xk6-faker) | Generate random fake data
+[xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
 [xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring
 
 

@@ -22,14 +22,14 @@ Repository | Description
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [gpiechnik2/xk6-httpagg](https://github.com/gpiechnik2/xk6-httpagg) | Aggregate HTTP requests into an HTML report
 [gpiechnik2/xk6-smtp](https://github.com/gpiechnik2/xk6-smtp) | Use SMTP protocol to send emails
-[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write performance
+[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [grafana/xk6-dashboard](https://github.com/grafana/xk6-dashboard) | Create a web-based metrics dashboard
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | Run external commands
-[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate random fake data
+[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
-[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Client for load testing Loki
+[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) | Export results to InfluxDB v2
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
@@ -45,7 +45,7 @@ Repository | Description
 [grafana/xk6-sql-driver-sqlite3](https://github.com/grafana/xk6-sql-driver-sqlite3) | xk6-sql driver extension for SQLite v3 database support
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support
 [grafana/xk6-sql-driver-ramsql](https://github.com/grafana/xk6-sql-driver-ramsql) | xk6-sql driver extension for RamSQL database support
-[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | SSH
+[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | Export results to AWS Timestream

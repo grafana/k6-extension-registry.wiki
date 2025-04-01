@@ -36,11 +36,11 @@ The following extensions have compliance issues. The goal is to fix these issues
 
 Name | Issues | Description
 -----|--------|------------
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-prometheus-remote/grade.svg) [xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | smoke types   | Test Prometheus Remote Write performance
+![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-prometheus-remote/grade.svg) [xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | smoke types   | Test Prometheus Remote Write-compatible endpoints
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-disruptor/grade.svg) [xk6-disruptor](https://github.com/grafana/xk6-disruptor) | smoke examples types   | Inject faults to test 💣
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-exec/grade.svg) [xk6-exec](https://github.com/grafana/xk6-exec) | smoke types   | Run external commands
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-kubernetes/grade.svg) [xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | smoke types   | Interact with Kubernetes clusters
-![grade B](https://registry.k6.io/module/github.com/grafana/xk6-ssh/grade.svg) [xk6-ssh](https://github.com/grafana/xk6-ssh) | types   | SSH
+![grade B](https://registry.k6.io/module/github.com/grafana/xk6-ssh/grade.svg) [xk6-ssh](https://github.com/grafana/xk6-ssh) | types   | Use SSH connections in your tests
 
 
 **Explanation of compliance checks:**
