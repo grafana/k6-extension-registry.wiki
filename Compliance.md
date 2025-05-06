@@ -23,7 +23,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/JorTurFer/xk6-input-prometheus/grade.svg) [JorTurFer/xk6-input-prometheus](https://github.com/JorTurFer/xk6-input-prometheus) | smoke examples types   | Enables real-time input from prometheus
 ![grade C](https://registry.k6.io/module/github.com/Juandavi1/xk6-prompt/grade.svg) [Juandavi1/xk6-prompt](https://github.com/Juandavi1/xk6-prompt) | smoke types   | Support for input arguments via UI
 ![grade A](https://registry.k6.io/module/github.com/LeonAdato/xk6-output-statsd/grade.svg) [LeonAdato/xk6-output-statsd](https://github.com/LeonAdato/xk6-output-statsd) |  🎉  | Enables real-time output of test metrics to a StatsD service
-![grade A](https://registry.k6.io/module/github.com/Maksimall89/xk6-output-clickhouse/grade.svg) [Maksimall89/xk6-output-clickhouse](https://github.com/Maksimall89/xk6-output-clickhouse) |  🎉  | Export results to ClickHouse
+![grade D](https://registry.k6.io/module/github.com/Maksimall89/xk6-output-clickhouse/grade.svg) [Maksimall89/xk6-output-clickhouse](https://github.com/Maksimall89/xk6-output-clickhouse) | build smoke examples types   | Export results to ClickHouse
 ![grade C](https://registry.k6.io/module/github.com/SYM01/xk6-proxy/grade.svg) [SYM01/xk6-proxy](https://github.com/SYM01/xk6-proxy) | smoke types   | Dynamic proxy support, allow changing the HTTP proxy settings in the script
 ![grade C](https://registry.k6.io/module/github.com/acuenca-facephi/xk6-read/grade.svg) [acuenca-facephi/xk6-read](https://github.com/acuenca-facephi/xk6-read) | smoke types   | Read files and directories
 ![grade C](https://registry.k6.io/module/github.com/akiomik/xk6-nostr/grade.svg) [akiomik/xk6-nostr](https://github.com/akiomik/xk6-nostr) | smoke types   | Interact with Nostr relays
@@ -52,7 +52,7 @@ Repository | Issues | Description
 ![grade D](https://registry.k6.io/module/github.com/grafana/xk6-output-kafka/grade.svg) [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | build smoke examples types   | Export k6 results in real-time to Kafka
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-output-timescaledb/grade.svg) [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) |  🎉  | Export k6 results to TimescaleDB
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-plugin/grade.svg) [grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | smoke types   | Create k6 plugins using JavaScript and Node.js
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-python/grade.svg) [grafana/xk6-python](https://github.com/grafana/xk6-python) | smoke types   | Write k6 tests in Python
+![grade D](https://registry.k6.io/module/github.com/grafana/xk6-python/grade.svg) [grafana/xk6-python](https://github.com/grafana/xk6-python) | build smoke examples types   | Write k6 tests in Python
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-crawler/grade.svg) [grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) |  🎉  | Web crawler API for k6
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sm/grade.svg) [grafana/xk6-sm](https://github.com/grafana/xk6-sm) |  🎉  | Output extension for Synthetic Monitoring
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql/grade.svg) [grafana/xk6-sql](https://github.com/grafana/xk6-sql) |  🎉  | Load-test SQL Servers

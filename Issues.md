@@ -1,12 +1,14 @@
 Lists of extensions based on issues found by the compliance check. A specific extension can be included in several lists, since an extension can have several issues.
 
 ## build
-The following extensions are not buildable with the latest ([v0.58.0](https://github.com/grafana/k6/releases/tag/v0.58.0)) k6 version.
+The following extensions are not buildable with the latest ([v1.0.0](https://github.com/grafana/k6/releases/tag/v1.0.0)) k6 version.
 
 Repository | Description
 -----------|------------
+[Maksimall89/xk6-output-clickhouse](https://github.com/Maksimall89/xk6-output-clickhouse) | Export results to ClickHouse
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
+[grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 
 
@@ -16,10 +18,12 @@ The following JavaScript extensions do not have examples in the `examples` folde
 Repository | Description
 -----------|------------
 [JorTurFer/xk6-input-prometheus](https://github.com/JorTurFer/xk6-input-prometheus) | Enables real-time input from prometheus
+[Maksimall89/xk6-output-clickhouse](https://github.com/Maksimall89/xk6-output-clickhouse) | Export results to ClickHouse
 [deejiw/xk6-interpret](https://github.com/deejiw/xk6-interpret) | Interpret Go code
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
+[grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
@@ -48,6 +52,7 @@ Repository | Description
 [GhMartingit/xk6-mongo](https://github.com/GhMartingit/xk6-mongo) | Load-test Mongo no-SQL databases
 [JorTurFer/xk6-input-prometheus](https://github.com/JorTurFer/xk6-input-prometheus) | Enables real-time input from prometheus
 [Juandavi1/xk6-prompt](https://github.com/Juandavi1/xk6-prompt) | Support for input arguments via UI
+[Maksimall89/xk6-output-clickhouse](https://github.com/Maksimall89/xk6-output-clickhouse) | Export results to ClickHouse
 [SYM01/xk6-proxy](https://github.com/SYM01/xk6-proxy) | Dynamic proxy support, allow changing the HTTP proxy settings in the script
 [acuenca-facephi/xk6-read](https://github.com/acuenca-facephi/xk6-read) | Read files and directories
 [akiomik/xk6-nostr](https://github.com/akiomik/xk6-nostr) | Interact with Nostr relays
@@ -100,6 +105,7 @@ Repository | Description
 [GhMartingit/xk6-mongo](https://github.com/GhMartingit/xk6-mongo) | Load-test Mongo no-SQL databases
 [JorTurFer/xk6-input-prometheus](https://github.com/JorTurFer/xk6-input-prometheus) | Enables real-time input from prometheus
 [Juandavi1/xk6-prompt](https://github.com/Juandavi1/xk6-prompt) | Support for input arguments via UI
+[Maksimall89/xk6-output-clickhouse](https://github.com/Maksimall89/xk6-output-clickhouse) | Export results to ClickHouse
 [SYM01/xk6-proxy](https://github.com/SYM01/xk6-proxy) | Dynamic proxy support, allow changing the HTTP proxy settings in the script
 [acuenca-facephi/xk6-read](https://github.com/acuenca-facephi/xk6-read) | Read files and directories
 [akiomik/xk6-nostr](https://github.com/akiomik/xk6-nostr) | Interact with Nostr relays
