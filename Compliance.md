@@ -91,6 +91,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/github.com/walterwanderley/xk6-stomp/grade.svg) [walterwanderley/xk6-stomp](https://github.com/walterwanderley/xk6-stomp) | smoke types   | Client for STOMP protocol
 ![grade C](https://registry.k6.io/module/gitlab.com/szkiba/xk6-banner/grade.svg) [szkiba/xk6-banner](https://gitlab.com/szkiba/xk6-banner) | smoke types   | Print ASCII art banner from k6 test
 ![grade C](https://registry.k6.io/module/github.com/ogarciacar/xk6-sftp/grade.svg) [ogarciacar/xk6-sftp](https://github.com/ogarciacar/xk6-sftp) | smoke types   | SFTP extension for k6
+![grade C](https://registry.k6.io/module/github.com/prmuthu/xk6-amqp/grade.svg) [prmuthu/xk6-amqp](https://github.com/prmuthu/xk6-amqp) | smoke types   | To publish and consume messages using AMQP protocol
 
 
 The **issues** column contains the IDs of the failed checkers.
