@@ -8,7 +8,6 @@ Repository | Description
 [Maksimall89/xk6-output-clickhouse](https://github.com/Maksimall89/xk6-output-clickhouse) | Export results to ClickHouse
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
-[grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 
 
@@ -23,7 +22,6 @@ Repository | Description
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
-[grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
