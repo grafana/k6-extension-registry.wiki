@@ -71,7 +71,6 @@ Repository | Description
 [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | Run external commands
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
-[grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
@@ -126,7 +125,6 @@ Repository | Description
 [grafana/xk6-exec](https://github.com/grafana/xk6-exec) | Run external commands
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
-[grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python

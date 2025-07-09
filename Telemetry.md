@@ -8,7 +8,7 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 pie showData 
 "A" : 23
 "B" : 1
-"C" : 45
+"C" : 44
 "D" : 4
 ```
 
@@ -29,8 +29,8 @@ pie showData title
 "build" : 4
 "examples" : 14
 "replace" : 1
-"smoke" : 49
-"types" : 45
+"smoke" : 48
+"types" : 44
 ```
 
 <div align="center">
@@ -40,8 +40,8 @@ Metric | Description | Value
 issue_build_count | Number of extensions not buildable with the latest k6 version | 4
 issue_examples_count | Number of extensions without examples directory | 14
 issue_replace_count | Number of extensions with replace directive in go.mod | 1
-issue_smoke_count | Number of extensions without smoke test script | 49
-issue_types_count | Number of extensions without API declaration file | 45
+issue_smoke_count | Number of extensions without smoke test script | 48
+issue_types_count | Number of extensions without API declaration file | 44
 
 
 </div>
@@ -52,18 +52,18 @@ Metrics by support. Unofficial extensions are actually community-supported exten
 
 ```mermaid
 pie showData
-"community" : 60
+"community" : 59
 "official" : 13
-"unofficial" : 12
+"unofficial" : 11
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-tier_community_count | Number of extension in the community' tier | 60
+tier_community_count | Number of extension in the community' tier | 59
 tier_official_count | Number of extensions in the 'official' tier | 13
-tier_unofficial_count | Number of unofficial extensions | 12
+tier_unofficial_count | Number of unofficial extensions | 11
 
 
 </div>
@@ -75,7 +75,7 @@ Metrics by product. Since an extension may be supported in several products, the
 ```mermaid
 pie showData
 "Grafana Cloud k6" : 4
-"Grafana k6" : 72
+"Grafana k6" : 71
 "Synthetic Monitoring" : 2
 ```
 
@@ -84,7 +84,7 @@ pie showData
 Metric | Description | Value
 -------|-------|------------
 product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4
-product_oss_count | Number of extensions available in Grafana k6 | 72
+product_oss_count | Number of extensions available in Grafana k6 | 71
 product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2
 
 
@@ -104,7 +104,7 @@ pie showData
 "misc" : 15
 "observability" : 11
 "protocol" : 12
-"reporting" : 12
+"reporting" : 11
 ```
 
 <div align="center">
@@ -119,7 +119,7 @@ category_messaging_count | Number of extensions in the 'messaging' category | 11
 category_misc_count | Number of extensions in the 'misc' category | 15
 category_observability_count | Number of extensions in the 'observability' category | 11
 category_protocol_count | Number of extensions in the 'protocol' category | 12
-category_reporting_count | Number of extensions in the 'reporting' category | 12
+category_reporting_count | Number of extensions in the 'reporting' category | 11
 
 
 </div>
@@ -130,7 +130,7 @@ Metrics by extension type. Since an extension can implement both JavaScript and 
 
 ```mermaid
 pie showData
-"javascript" : 59
+"javascript" : 58
 "output" : 15
 ```
 
@@ -138,7 +138,7 @@ pie showData
 
 Metric | Description | Value
 -------|-------|------------
-type_javascript_count | Number of JavaScript extension | 59
+type_javascript_count | Number of JavaScript extension | 58
 type_output_count | Number of Output extension | 15
 
 
@@ -160,25 +160,25 @@ category_messaging_count | Number of extensions in the 'messaging' category | 11
 category_misc_count | Number of extensions in the 'misc' category | 15 
 category_observability_count | Number of extensions in the 'observability' category | 11 
 category_protocol_count | Number of extensions in the 'protocol' category | 12 
-category_reporting_count | Number of extensions in the 'reporting' category | 12 
+category_reporting_count | Number of extensions in the 'reporting' category | 11 
 cgo_count | Number of extensions requiring cgo | 1 
-extension_count | The total number of extensions | 73 
+extension_count | The total number of extensions | 72 
 grade_a_count | Number of A-grade extensions | 23 
 grade_b_count | Number of B-grade extensions | 1 
-grade_c_count | Number of C-grade extensions | 45 
+grade_c_count | Number of C-grade extensions | 44 
 grade_d_count | Number of D-grade extensions | 4 
 issue_build_count | Number of extensions not buildable with the latest k6 version | 4 
 issue_examples_count | Number of extensions without examples directory | 14 
 issue_replace_count | Number of extensions with replace directive in go.mod | 1 
-issue_smoke_count | Number of extensions without smoke test script | 49 
-issue_types_count | Number of extensions without API declaration file | 45 
+issue_smoke_count | Number of extensions without smoke test script | 48 
+issue_types_count | Number of extensions without API declaration file | 44 
 product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4 
-product_oss_count | Number of extensions available in Grafana k6 | 72 
+product_oss_count | Number of extensions available in Grafana k6 | 71 
 product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2 
-tier_community_count | Number of extension in the community' tier | 60 
+tier_community_count | Number of extension in the community' tier | 59 
 tier_official_count | Number of extensions in the 'official' tier | 13 
-tier_unofficial_count | Number of unofficial extensions | 12 
-type_javascript_count | Number of JavaScript extension | 59 
+tier_unofficial_count | Number of unofficial extensions | 11 
+type_javascript_count | Number of JavaScript extension | 58 
 type_output_count | Number of Output extension | 15 
 
 

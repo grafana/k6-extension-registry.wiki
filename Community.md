@@ -24,7 +24,6 @@ Name | Description
 [xk6-smtp](https://github.com/gpiechnik2/xk6-smtp) | Use SMTP protocol to send emails
 [xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | Client for load testing distributed tracing backends
 [xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
-[xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB
 [xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js

@@ -36,7 +36,6 @@ Repository | Description | Availability
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | oss cloud synthetic 
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters | oss 
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | oss cloud 
-[grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications | oss 
 [grafana/xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) | Export results to InfluxDB v2 | oss 
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka | oss 
 [grafana/xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) | Export k6 results to TimescaleDB | oss 

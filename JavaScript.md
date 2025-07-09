@@ -26,7 +26,6 @@ Name | Description
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
-[grafana/xk6-notification](https://github.com/grafana/xk6-notification) | Create notifications
 [grafana/xk6-plugin](https://github.com/grafana/xk6-plugin) | Create k6 plugins using JavaScript and Node.js
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [grafana/xk6-crawler](https://github.com/grafana/xk6-crawler) | Web crawler API for k6
