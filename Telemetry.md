@@ -74,7 +74,7 @@ Metrics by product. Since an extension may be supported in several products, the
 
 ```mermaid
 pie showData
-"Grafana Cloud k6" : 4
+"Grafana Cloud k6" : 11
 "Grafana k6" : 71
 "Synthetic Monitoring" : 2
 ```
@@ -83,7 +83,7 @@ pie showData
 
 Metric | Description | Value
 -------|-------|------------
-product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4
+product_cloud_count | Number of extensions available in Grafana Cloud k6 | 11
 product_oss_count | Number of extensions available in Grafana k6 | 71
 product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2
 
@@ -172,7 +172,7 @@ issue_examples_count | Number of extensions without examples directory | 14
 issue_replace_count | Number of extensions with replace directive in go.mod | 1 
 issue_smoke_count | Number of extensions without smoke test script | 48 
 issue_types_count | Number of extensions without API declaration file | 44 
-product_cloud_count | Number of extensions available in Grafana Cloud k6 | 4 
+product_cloud_count | Number of extensions available in Grafana Cloud k6 | 11 
 product_oss_count | Number of extensions available in Grafana k6 | 71 
 product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2 
 tier_community_count | Number of extension in the community' tier | 59 

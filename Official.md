@@ -10,9 +10,9 @@ Name | Description | Availability
 [xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | Interact with Kubernetes clusters | oss 
 [xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) | Export results to InfluxDB v2 | oss 
 [xk6-sm](https://github.com/grafana/xk6-sm) | Output extension for Synthetic Monitoring | synthetic 
-[xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | oss 
-[xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | oss 
-[xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | oss 
+[xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | oss cloud 
+[xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | oss cloud 
+[xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | oss cloud 
 [xk6-sql-driver-sqlite3](https://github.com/grafana/xk6-sql-driver-sqlite3) | xk6-sql driver extension for SQLite v3 database support | oss 
 [xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | oss cloud 
 
