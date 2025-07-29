@@ -95,6 +95,7 @@ Repository | Description
 [szkiba/xk6-banner](https://gitlab.com/szkiba/xk6-banner) | Print ASCII art banner from k6 test
 [ogarciacar/xk6-sftp](https://github.com/ogarciacar/xk6-sftp) | SFTP extension for k6
 [prmuthu/xk6-amqp](https://github.com/prmuthu/xk6-amqp) | To publish and consume messages using AMQP protocol
+[kressnick25/xk6-ldap](https://github.com/kressnick25/xk6-ldap) | Load-testing for the LDAP protocol
 
 ## types
 The following JavaScript extensions do not have a TypeScript API declaration (`index.d.ts`).
@@ -145,4 +146,5 @@ Repository | Description
 [szkiba/xk6-banner](https://gitlab.com/szkiba/xk6-banner) | Print ASCII art banner from k6 test
 [ogarciacar/xk6-sftp](https://github.com/ogarciacar/xk6-sftp) | SFTP extension for k6
 [prmuthu/xk6-amqp](https://github.com/prmuthu/xk6-amqp) | To publish and consume messages using AMQP protocol
+[kressnick25/xk6-ldap](https://github.com/kressnick25/xk6-ldap) | Load-testing for the LDAP protocol
 

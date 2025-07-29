@@ -61,6 +61,7 @@ Name | Description
 [xk6-banner](https://gitlab.com/szkiba/xk6-banner) | Print ASCII art banner from k6 test
 [xk6-sftp](https://github.com/ogarciacar/xk6-sftp) | SFTP extension for k6
 [xk6-amqp](https://github.com/prmuthu/xk6-amqp) | To publish and consume messages using AMQP protocol
+[xk6-ldap](https://github.com/kressnick25/xk6-ldap) | Load-testing for the LDAP protocol
 
 
 The list can be downloaded in [JSON format](https://registry.k6.io/tier/community.json) using the command below.
