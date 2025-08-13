@@ -1,7 +1,7 @@
 Lists of extensions based on issues found by the compliance check. A specific extension can be included in several lists, since an extension can have several issues.
 
 ## build
-The following extensions are not buildable with the latest ([v1.2.0](https://github.com/grafana/k6/releases/tag/v1.2.0)) k6 version.
+The following extensions are not buildable with the latest ([v1.2.1](https://github.com/grafana/k6/releases/tag/v1.2.1)) k6 version.
 
 Repository | Description
 -----------|------------
