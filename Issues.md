@@ -1,7 +1,7 @@
 Lists of extensions based on issues found by the compliance check. A specific extension can be included in several lists, since an extension can have several issues.
 
 ## build
-The following extensions are not buildable with the latest ([v1.1.0](https://github.com/grafana/k6/releases/tag/v1.1.0)) k6 version.
+The following extensions are not buildable with the latest ([v1.2.0](https://github.com/grafana/k6/releases/tag/v1.2.0)) k6 version.
 
 Repository | Description
 -----------|------------
@@ -9,6 +9,8 @@ Repository | Description
 [golioth/xk6-coap](https://github.com/golioth/xk6-coap) | Interact with Constrained Application Protocol endpoints
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
+[leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | Export results to AWS Timestream
+[kressnick25/xk6-ldap](https://github.com/kressnick25/xk6-ldap) | Load-testing for the LDAP protocol
 
 
 ## examples
@@ -23,6 +25,7 @@ Repository | Description
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Inject faults to test 💣
 [grafana/xk6-output-kafka](https://github.com/grafana/xk6-output-kafka) | Export k6 results in real-time to Kafka
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
+[leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | Export results to AWS Timestream
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [skibum55/xk6-git](https://github.com/skibum55/xk6-git) | Clone Git repositories from tests
 [szkiba/xk6-ansible-vault](https://github.com/szkiba/xk6-ansible-vault) | Encrypt and decrypt Ansible Vault
@@ -30,6 +33,7 @@ Repository | Description
 [szkiba/xk6-g0](https://github.com/szkiba/xk6-g0) | Write k6 tests in golang
 [szkiba/xk6-toml](https://github.com/szkiba/xk6-toml) | Encode and decode TOML values
 [szkiba/xk6-yaml](https://github.com/szkiba/xk6-yaml) | Encode and decode YAML values
+[kressnick25/xk6-ldap](https://github.com/kressnick25/xk6-ldap) | Load-testing for the LDAP protocol
 
 
 
@@ -76,6 +80,7 @@ Repository | Description
 [grafana/xk6-python](https://github.com/grafana/xk6-python) | Write k6 tests in Python
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
+[leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | Export results to AWS Timestream
 [Maksimall89/xk6-telegram](https://github.com/Maksimall89/xk6-telegram) | Interact with Telegram Bots
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [nicholasvuono/xk6-playwright](https://github.com/nicholasvuono/xk6-playwright) | Browser automation and end-to-end web testing using Playwright
@@ -132,6 +137,7 @@ Repository | Description
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests
 [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | Add support for webtransport protocol
 [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | Support for Tracetest test execution and tracing client
+[leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | Export results to AWS Timestream
 [Maksimall89/xk6-telegram](https://github.com/Maksimall89/xk6-telegram) | Interact with Telegram Bots
 [nicholasvuono/xk6-playwright](https://github.com/nicholasvuono/xk6-playwright) | Browser automation and end-to-end web testing using Playwright
 [oleiade/xk6-kv](https://github.com/oleiade/xk6-kv) | Share key-value data between VUs

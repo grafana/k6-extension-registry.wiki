@@ -6,10 +6,10 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 
 ```mermaid
 pie showData 
-"A" : 23
+"A" : 22
 "B" : 1
-"C" : 45
-"D" : 4
+"C" : 44
+"D" : 6
 ```
 
 <div align="center">
@@ -26,22 +26,22 @@ Metrics by extension compliance issues. Since an extension may have several comp
 
 ```mermaid
 pie showData title 
-"build" : 4
-"examples" : 14
+"build" : 6
+"examples" : 16
 "replace" : 1
-"smoke" : 49
-"types" : 45
+"smoke" : 50
+"types" : 46
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-issue_build_count | Number of extensions not buildable with the latest k6 version | 4
-issue_examples_count | Number of extensions without examples directory | 14
+issue_build_count | Number of extensions not buildable with the latest k6 version | 6
+issue_examples_count | Number of extensions without examples directory | 16
 issue_replace_count | Number of extensions with replace directive in go.mod | 1
-issue_smoke_count | Number of extensions without smoke test script | 49
-issue_types_count | Number of extensions without API declaration file | 45
+issue_smoke_count | Number of extensions without smoke test script | 50
+issue_types_count | Number of extensions without API declaration file | 46
 
 
 </div>
@@ -163,15 +163,15 @@ category_protocol_count | Number of extensions in the 'protocol' category | 13
 category_reporting_count | Number of extensions in the 'reporting' category | 11 
 cgo_count | Number of extensions requiring cgo | 1 
 extension_count | The total number of extensions | 73 
-grade_a_count | Number of A-grade extensions | 23 
+grade_a_count | Number of A-grade extensions | 22 
 grade_b_count | Number of B-grade extensions | 1 
-grade_c_count | Number of C-grade extensions | 45 
-grade_d_count | Number of D-grade extensions | 4 
-issue_build_count | Number of extensions not buildable with the latest k6 version | 4 
-issue_examples_count | Number of extensions without examples directory | 14 
+grade_c_count | Number of C-grade extensions | 44 
+grade_d_count | Number of D-grade extensions | 6 
+issue_build_count | Number of extensions not buildable with the latest k6 version | 6 
+issue_examples_count | Number of extensions without examples directory | 16 
 issue_replace_count | Number of extensions with replace directive in go.mod | 1 
-issue_smoke_count | Number of extensions without smoke test script | 49 
-issue_types_count | Number of extensions without API declaration file | 45 
+issue_smoke_count | Number of extensions without smoke test script | 50 
+issue_types_count | Number of extensions without API declaration file | 46 
 product_cloud_count | Number of extensions available in Grafana Cloud k6 | 10 
 product_oss_count | Number of extensions available in Grafana k6 | 72 
 product_synthetic_count | Number of extensions available in Synthetic Monitoring | 2 
