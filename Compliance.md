@@ -65,7 +65,7 @@ Repository | Issues | Description
 ![grade B](https://registry.k6.io/module/github.com/grafana/xk6-ssh/grade.svg) [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | types   | Use SSH connections in your tests
 ![grade C](https://registry.k6.io/module/github.com/kelseyaubrecht/xk6-webtransport/grade.svg) [kelseyaubrecht/xk6-webtransport](https://github.com/kelseyaubrecht/xk6-webtransport) | smoke types   | Add support for webtransport protocol
 ![grade D](https://registry.k6.io/module/github.com/kubeshop/xk6-tracetest/grade.svg) [kubeshop/xk6-tracetest](https://github.com/kubeshop/xk6-tracetest) | build smoke examples types   | Support for Tracetest test execution and tracing client
-![grade D](https://registry.k6.io/module/github.com/leonyork/xk6-output-timestream/grade.svg) [leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) | build smoke examples types   | Export results to AWS Timestream
+![grade A](https://registry.k6.io/module/github.com/leonyork/xk6-output-timestream/grade.svg) [leonyork/xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) |  🎉  | Export results to AWS Timestream
 ![grade C](https://registry.k6.io/module/github.com/maksimall89/xk6-telegram/grade.svg) [Maksimall89/xk6-telegram](https://github.com/Maksimall89/xk6-telegram) | smoke types   | Interact with Telegram Bots
 ![grade A](https://registry.k6.io/module/github.com/martymarron/xk6-output-prometheus-pushgateway/grade.svg) [martymarron/xk6-output-prometheus-pushgateway](https://github.com/martymarron/xk6-output-prometheus-pushgateway) |  🎉  | Export results to Prometheus pushgateway
 ![grade C](https://registry.k6.io/module/github.com/mostafa/xk6-kafka/grade.svg) [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | smoke examples   | Load test Apache Kafka. Includes support for Avro messages.
@@ -91,7 +91,7 @@ Repository | Issues | Description
 ![grade C](https://registry.k6.io/module/gitlab.com/szkiba/xk6-banner/grade.svg) [szkiba/xk6-banner](https://gitlab.com/szkiba/xk6-banner) | smoke types   | Print ASCII art banner from k6 test
 ![grade C](https://registry.k6.io/module/github.com/ogarciacar/xk6-sftp/grade.svg) [ogarciacar/xk6-sftp](https://github.com/ogarciacar/xk6-sftp) | smoke types   | SFTP extension for k6
 ![grade C](https://registry.k6.io/module/github.com/prmuthu/xk6-amqp/grade.svg) [prmuthu/xk6-amqp](https://github.com/prmuthu/xk6-amqp) | smoke types   | To publish and consume messages using AMQP protocol
-![grade D](https://registry.k6.io/module/github.com/kressnick25/xk6-ldap/grade.svg) [kressnick25/xk6-ldap](https://github.com/kressnick25/xk6-ldap) | build smoke examples types   | Load-testing for the LDAP protocol
+![grade C](https://registry.k6.io/module/github.com/kressnick25/xk6-ldap/grade.svg) [kressnick25/xk6-ldap](https://github.com/kressnick25/xk6-ldap) | smoke types   | Load-testing for the LDAP protocol
 
 
 The **issues** column contains the IDs of the failed checkers.
