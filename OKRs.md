@@ -7,7 +7,7 @@ Official extensions must meet all compliance requirements.
 
 ## Key Results
 
-### Grade: 57%
+### Grade: 62%
 
 All official extensions should have a compliance grade of A.
 
@@ -19,14 +19,14 @@ B | 1
 C | 4
 
 
-### No Issues: 57%
+### No Issues: 62%
 
 Official extensions should not have compliance issues.
 
 
 Has Issues | No Issues
 -----------|----------
-6 | 8
+5 | 8
 
 
 
