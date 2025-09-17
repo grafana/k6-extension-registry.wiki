@@ -6,10 +6,9 @@ Metrics by extension compliance grades. The grade for the fully compliant (witho
 
 ```mermaid
 pie showData 
-"A" : 23
+"A" : 7
 "B" : 1
-"C" : 46
-"D" : 4
+"C" : 4
 ```
 
 <div align="center">
@@ -26,22 +25,20 @@ Metrics by extension compliance issues. Since an extension may have several comp
 
 ```mermaid
 pie showData title 
-"build" : 4
-"examples" : 14
+"examples" : 1
 "replace" : 1
-"smoke" : 50
-"types" : 46
+"smoke" : 4
+"types" : 4
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-issue_build_count | Number of extensions not buildable with the latest k6 version | 4
-issue_examples_count | Number of extensions without examples directory | 14
+issue_examples_count | Number of extensions without examples directory | 1
 issue_replace_count | Number of extensions with replace directive in go.mod | 1
-issue_smoke_count | Number of extensions without smoke test script | 50
-issue_types_count | Number of extensions without API declaration file | 46
+issue_smoke_count | Number of extensions without smoke test script | 4
+issue_types_count | Number of extensions without API declaration file | 4
 
 
 </div>
@@ -50,16 +47,16 @@ issue_types_count | Number of extensions without API declaration file | 46
 
 ```mermaid
 pie showData
-"community" : 61
-"official" : 14
+"community" : 5
+"official" : 8
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-tier_community_count | Number of extension in the community' tier | 61
-tier_official_count | Number of extensions in the 'official' tier | 14
+tier_community_count | Number of extension in the community' tier | 5
+tier_official_count | Number of extensions in the 'official' tier | 8
 
 
 </div>
@@ -88,18 +85,16 @@ The table below contains all available metrics from the registry.
 
 Metric | Description | Value
 -------|-------|------------
-extension_count | The total number of extensions | 75 
-grade_a_count | Number of A-grade extensions | 23 
+extension_count | The total number of extensions | 13 
+grade_a_count | Number of A-grade extensions | 7 
 grade_b_count | Number of B-grade extensions | 1 
-grade_c_count | Number of C-grade extensions | 46 
-grade_d_count | Number of D-grade extensions | 4 
-issue_build_count | Number of extensions not buildable with the latest k6 version | 4 
-issue_examples_count | Number of extensions without examples directory | 14 
+grade_c_count | Number of C-grade extensions | 4 
+issue_examples_count | Number of extensions without examples directory | 1 
 issue_replace_count | Number of extensions with replace directive in go.mod | 1 
-issue_smoke_count | Number of extensions without smoke test script | 50 
-issue_types_count | Number of extensions without API declaration file | 46 
-tier_community_count | Number of extension in the community' tier | 61 
-tier_official_count | Number of extensions in the 'official' tier | 14 
+issue_smoke_count | Number of extensions without smoke test script | 4 
+issue_types_count | Number of extensions without API declaration file | 4 
+tier_community_count | Number of extension in the community' tier | 5 
+tier_official_count | Number of extensions in the 'official' tier | 8 
 
 
 </div>
