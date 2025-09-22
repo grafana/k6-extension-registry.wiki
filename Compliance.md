@@ -21,7 +21,7 @@ Repository | Issues | Description
 -----------|--------|-------------
 ![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-prometheus-remote/grade.svg) [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | smoke types   | Test Prometheus Remote Write-compatible endpoints
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-faker/grade.svg) [grafana/xk6-faker](https://github.com/grafana/xk6-faker) |  🎉  | Generate fake data in your tests
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types   | Test Grafana Loki log ingestion endpoints
+![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types codeowners   | Test Grafana Loki log ingestion endpoints
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql/grade.svg) [grafana/xk6-sql](https://github.com/grafana/xk6-sql) |  🎉  | Load-test SQL Servers
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-mysql/grade.svg) [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) |  🎉  | xk6-sql driver extension for MySQL database support
 ![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-postgres/grade.svg) [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) |  🎉  | xk6-sql driver extension for Postgres database support

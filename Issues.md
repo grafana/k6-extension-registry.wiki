@@ -1,6 +1,12 @@
 Lists of extensions based on issues found by the compliance check. A specific extension can be included in several lists, since an extension can have several issues.
 
 
+## codeowners
+The following official extensions do not have a `CODEOWNERS` file.
+
+Repository | Description
+-----------|------------
+[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 
 ## examples
 The following JavaScript extensions do not have examples in the `examples` folder.

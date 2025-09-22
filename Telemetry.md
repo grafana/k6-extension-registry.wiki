@@ -25,6 +25,7 @@ Metrics by extension compliance issues. Since an extension may have several comp
 
 ```mermaid
 pie showData title 
+"codeowners" : 1
 "examples" : 1
 "replace" : 1
 "smoke" : 4
@@ -35,6 +36,7 @@ pie showData title
 
 Metric | Description | Value
 -------|-------|------------
+issue_codeowners_count | Number of extensions without CODEOWNERS file | 1
 issue_examples_count | Number of extensions without examples directory | 1
 issue_replace_count | Number of extensions with replace directive in go.mod | 1
 issue_smoke_count | Number of extensions without smoke test script | 4
@@ -89,6 +91,7 @@ extension_count | The total number of extensions | 13
 grade_a_count | Number of A-grade extensions | 7 
 grade_b_count | Number of B-grade extensions | 1 
 grade_c_count | Number of C-grade extensions | 4 
+issue_codeowners_count | Number of extensions without CODEOWNERS file | 1 
 issue_examples_count | Number of extensions without examples directory | 1 
 issue_replace_count | Number of extensions with replace directive in go.mod | 1 
 issue_smoke_count | Number of extensions without smoke test script | 4 
