@@ -2,7 +2,7 @@ Compliance check results for all registered extensions.
 
 ### Checkers
 
-Compliance with the requirements expected of k6 extensions is checked by various compliance checkers. The result of the checks is compliance as a percentage value (`0-100`). This value is created as a weighted, normalized value of the scores of each checker. A compliance grade is created from the percentage value (`A`-`F`, `A` is the best).
+Compliance with the requirements expected of k6 extensions is checked by various checkers.
 
   - `module` - checks if there is a valid `go.mod`
   - `replace` - checks if there is no `replace` directive in `go.mod`
@@ -19,18 +19,21 @@ Compliance with the requirements expected of k6 extensions is checked by various
 
 Repository | Issues | Description
 -----------|--------|-------------
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-prometheus-remote/grade.svg) [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | smoke types   | Test Prometheus Remote Write-compatible endpoints
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-faker/grade.svg) [grafana/xk6-faker](https://github.com/grafana/xk6-faker) |  🎉  | Generate fake data in your tests
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types codeowners   | Test Grafana Loki log ingestion endpoints
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql/grade.svg) [grafana/xk6-sql](https://github.com/grafana/xk6-sql) |  🎉  | Load-test SQL Servers
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-mysql/grade.svg) [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) |  🎉  | xk6-sql driver extension for MySQL database support
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-postgres/grade.svg) [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) |  🎉  | xk6-sql driver extension for Postgres database support
-![grade B](https://registry.k6.io/module/github.com/grafana/xk6-ssh/grade.svg) [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | types   | Use SSH connections in your tests
-![grade C](https://registry.k6.io/module/github.com/mostafa/xk6-kafka/grade.svg) [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | smoke examples   | Load test Apache Kafka. Includes support for Avro messages.
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-azuresql/grade.svg) [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) |  🎉  | xk6-sql driver extension for Microsoft Azure SQL database support
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-clickhouse/grade.svg) [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) |  🎉  | xk6-sql driver extension for ClickHouse database support
-![grade A](https://registry.k6.io/module/github.com/grafana/xk6-sql-driver-sqlserver/grade.svg) [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) |  🎉  | xk6-sql driver extension for Microsoft SQL Server database support
-![grade C](https://registry.k6.io/module/github.com/phymbert/xk6-sse/grade.svg) [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | smoke types   | Server Sent Event
+[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | security vulnerability module versions build   | Test Prometheus Remote Write-compatible endpoints
+[grafana/xk6-dns](https://github.com/grafana/xk6-dns) | security vulnerability module versions build   | DNS resolution and lookups in your tests
+[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | security vulnerability module versions build   | Generate fake data in your tests
+[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | security vulnerability module versions build   | ICMP protocol support for k6
+[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | security vulnerability module versions build   | Test Grafana Loki log ingestion endpoints
+[grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | security vulnerability module versions build   | MQTT protocol support for k6
+[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | security vulnerability module versions build   | Load-test SQL Servers
+[grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | security vulnerability module versions build   | xk6-sql driver extension for MySQL database support
+[grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | security vulnerability module versions build   | xk6-sql driver extension for Postgres database support
+[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | security vulnerability module versions build   | Use SSH connections in your tests
+[mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | security vulnerability module versions build   | Load test Apache Kafka. Includes support for Avro messages.
+[grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | security vulnerability module versions build   | xk6-sql driver extension for Microsoft Azure SQL database support
+[grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | security vulnerability module versions build   | xk6-sql driver extension for ClickHouse database support
+[grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | security vulnerability module versions build   | xk6-sql driver extension for Microsoft SQL Server database support
+[phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | security vulnerability module versions build   | Server Sent Event
 
 
 The **issues** column contains the IDs of the failed checkers.

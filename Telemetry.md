@@ -1,23 +1,5 @@
 Metrics made from the content of the k6 extension registry are listed here, broken down according to different aspects. The page is automatically updated when the registry changes.
 
-## Extensions by Grade
-
-Metrics by extension compliance grades. The grade for the fully compliant (without issue) extension is A.
-
-```mermaid
-pie showData 
-"A" : 7
-"B" : 1
-"C" : 4
-```
-
-<div align="center">
-
-Metric | Description | Value
--------|-------|------------
-
-
-</div>
 
 ## Extensions by Issue
 
@@ -25,22 +7,18 @@ Metrics by extension compliance issues. Since an extension may have several comp
 
 ```mermaid
 pie showData title 
-"codeowners" : 1
-"examples" : 1
-"replace" : 1
-"smoke" : 4
-"types" : 4
+"build" : 15
+"module" : 15
+"versions" : 15
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-issue_codeowners_count | Number of extensions without CODEOWNERS file | 1
-issue_examples_count | Number of extensions without examples directory | 1
-issue_replace_count | Number of extensions with replace directive in go.mod | 1
-issue_smoke_count | Number of extensions without smoke test script | 4
-issue_types_count | Number of extensions without API declaration file | 4
+issue_build_count | Number of extensions not buildable with the latest k6 version | 15
+issue_module_count | Number of extensions without valid go.mod | 15
+issue_versions_count | Number of extensions without semantic versioning git tags | 15
 
 
 </div>
@@ -50,7 +28,7 @@ issue_types_count | Number of extensions without API declaration file | 4
 ```mermaid
 pie showData
 "community" : 5
-"official" : 8
+"official" : 11
 ```
 
 <div align="center">
@@ -58,7 +36,7 @@ pie showData
 Metric | Description | Value
 -------|-------|------------
 tier_community_count | Number of extension in the community' tier | 5
-tier_official_count | Number of extensions in the 'official' tier | 8
+tier_official_count | Number of extensions in the 'official' tier | 11
 
 
 </div>
@@ -87,17 +65,12 @@ The table below contains all available metrics from the registry.
 
 Metric | Description | Value
 -------|-------|------------
-extension_count | The total number of extensions | 13 
-grade_a_count | Number of A-grade extensions | 7 
-grade_b_count | Number of B-grade extensions | 1 
-grade_c_count | Number of C-grade extensions | 4 
-issue_codeowners_count | Number of extensions without CODEOWNERS file | 1 
-issue_examples_count | Number of extensions without examples directory | 1 
-issue_replace_count | Number of extensions with replace directive in go.mod | 1 
-issue_smoke_count | Number of extensions without smoke test script | 4 
-issue_types_count | Number of extensions without API declaration file | 4 
+extension_count | The total number of extensions | 16 
+issue_build_count | Number of extensions not buildable with the latest k6 version | 15 
+issue_module_count | Number of extensions without valid go.mod | 15 
+issue_versions_count | Number of extensions without semantic versioning git tags | 15 
 tier_community_count | Number of extension in the community' tier | 5 
-tier_official_count | Number of extensions in the 'official' tier | 8 
+tier_official_count | Number of extensions in the 'official' tier | 11 
 
 
 </div>

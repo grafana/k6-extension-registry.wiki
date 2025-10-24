@@ -3,47 +3,32 @@ Objective and Key Results for **official k6 extensions** based on the contents o
 
 ## Objective
 
-Official extensions must meet all compliance requirements.
+Official extensions must pass all compliance checks.
 
 ## Key Results
 
-### Grade: 50%
-
-All official extensions should have a compliance grade of A.
-
-
-Grade | Count
-------|------
-A | 4
-B | 1
-C | 2
-
-
-### No Issues: 50%
-
-Official extensions should not have compliance issues.
-
-
-Has Issues | No Issues
------------|----------
-4 | 4
+### Pass all checks: 0 / 11 (0%)
 
 
 
-## To-do's
-
-The following extensions have compliance issues. The goal is to fix these issues and empty the table.
+The following extensions have compliance issues.
 
 Name | Issues | Description
 -----|--------|------------
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-client-prometheus-remote/grade.svg) [xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | smoke types   | Test Prometheus Remote Write-compatible endpoints
-![grade C](https://registry.k6.io/module/github.com/grafana/xk6-loki/grade.svg) [xk6-loki](https://github.com/grafana/xk6-loki) | replace smoke types codeowners   | Test Grafana Loki log ingestion endpoints
-![grade B](https://registry.k6.io/module/github.com/grafana/xk6-ssh/grade.svg) [xk6-ssh](https://github.com/grafana/xk6-ssh) | types   | Use SSH connections in your tests
+[xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | security vulnerability module versions build  | Test Prometheus Remote Write-compatible endpoints
+[xk6-dns](https://github.com/grafana/xk6-dns) | security vulnerability module versions build  | DNS resolution and lookups in your tests
+[xk6-faker](https://github.com/grafana/xk6-faker) | security vulnerability module versions build  | Generate fake data in your tests
+[xk6-icmp](https://github.com/grafana/xk6-icmp) | security vulnerability module versions build  | ICMP protocol support for k6
+[xk6-loki](https://github.com/grafana/xk6-loki) | security vulnerability module versions build  | Test Grafana Loki log ingestion endpoints
+[xk6-mqtt](https://github.com/grafana/xk6-mqtt) | security vulnerability module versions build  | MQTT protocol support for k6
+[xk6-sql](https://github.com/grafana/xk6-sql) | security vulnerability module versions build  | Load-test SQL Servers
+[xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | security vulnerability module versions build  | xk6-sql driver extension for MySQL database support
+[xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | security vulnerability module versions build  | xk6-sql driver extension for Postgres database support
+[xk6-ssh](https://github.com/grafana/xk6-ssh) | security vulnerability module versions build  | Use SSH connections in your tests
 
 
 **Explanation of compliance checks:**
-  - `smoke` - checks if the smoke test script exists and runs successfully (`smoke.js`, `smoke.ts`, `smoke.test.js` or `smoke.test.ts` in the `test`,`tests`, `examples` or the base directory)
-  - `types` - checks if the TypeScript API declaration file exists (`index.d.ts` in the `docs`, `api-docs` or the base directory)
-  - `replace` - checks if there is no `replace` directive in `go.mod`
-  - `codeowners` - checks if there is a CODEOWNERS file (for official extensions) (in the `.github` or `docs` or in the base directory)
+  - `module` - checks if there is a valid `go.mod`
+  - `versions` - checks for semantic versioning git tags
+  - `build` - checks if the latest k6 version can be built with the extension
 
