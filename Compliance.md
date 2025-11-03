@@ -17,26 +17,45 @@ Compliance with the requirements expected of k6 extensions is checked by various
   - `codeowners` - checks if there is a CODEOWNERS file (for official extensions) (in the `.github` or `docs` or in the base directory)
 
 
-Repository | Issues | Description
------------|--------|-------------
-[grafana/xk6-dns](https://github.com/grafana/xk6-dns) | security vulnerability module versions build   | DNS resolution and lookups in your tests
-[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | security vulnerability module versions build   | Generate fake data in your tests
-[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) |  🎉  | ICMP protocol support for k6
-[grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | security vulnerability module versions build   | MQTT protocol support for k6
-[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | security vulnerability module versions build   | Load-test SQL Servers
-[grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | security vulnerability module versions build   | xk6-sql driver extension for MySQL database support
-[grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | security vulnerability module versions build   | xk6-sql driver extension for Postgres database support
-[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | security vulnerability module versions build   | Use SSH connections in your tests
-[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | security vulnerability module versions build   | Test Prometheus Remote Write-compatible endpoints
-[grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | security vulnerability   | This extension provides k6 with the required functionality required to load test distributed tracing backends.
-[grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | security   | Add fault injection capabilities to k6, following the chaos engineering principles.
-[mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | security vulnerability module versions build   | Load test Apache Kafka. Includes support for Avro messages.
-[grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) |  🎉  | A k6 extension for interacting with Kubernetes clusters while testing.
-[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | security vulnerability module versions build   | Test Grafana Loki log ingestion endpoints
-[grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | security vulnerability module versions build   | xk6-sql driver extension for Microsoft Azure SQL database support
-[grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | security vulnerability module versions build   | xk6-sql driver extension for ClickHouse database support
-[grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | security vulnerability module versions build   | xk6-sql driver extension for Microsoft SQL Server database support
-[phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | security vulnerability module versions build   | Server Sent Event
-
+Repository | Description | Version | Issues
+-----------|-------------|---------|--------
+[grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | v1.0.0 |  🎉 
+[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | v0.4.0 | security  
+&nbsp; | &nbsp; | v0.4.1 | security  
+&nbsp; | &nbsp; | v0.4.2 | security  
+&nbsp; | &nbsp; | v0.4.3 | security  
+&nbsp; | &nbsp; | v0.4.4 |  🎉 
+[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6 | v0.1.0 |  🎉 
+[grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 |  🎉 
+[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | v1.0.0 |  🎉 
+&nbsp; | &nbsp; | v1.0.1 |  🎉 
+&nbsp; | &nbsp; | v1.0.2 |  🎉 
+&nbsp; | &nbsp; | v1.0.3 |  🎉 
+&nbsp; | &nbsp; | v1.0.4 |  🎉 
+&nbsp; | &nbsp; | v1.0.5 |  🎉 
+[grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | v0.1.0 | build  
+&nbsp; | &nbsp; | v0.2.0 | build  
+&nbsp; | &nbsp; | v0.2.1 | build  
+[grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | v0.1.0 | build  
+&nbsp; | &nbsp; | v0.1.1 | build  
+[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | v0.1.0 | vulnerability  
+&nbsp; | &nbsp; | v0.1.1 | vulnerability  
+&nbsp; | &nbsp; | v0.1.2 |  🎉 
+&nbsp; | &nbsp; | v0.1.3 |  🎉 
+[grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints | v0.3.2 | security  
+[grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | This extension provides k6 with the required functionality required to load test distributed tracing backends. | v0.0.9 | security vulnerability  
+[grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Add fault injection capabilities to k6, following the chaos engineering principles. | v0.3.17 | security  
+[mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages. | v1.0.0 | security  
+[grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | A k6 extension for interacting with Kubernetes clusters while testing. | v0.10.3 |  🎉 
+[grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | v1.0.0 | security  
+&nbsp; | &nbsp; | v1.0.1 | security  
+[grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support | v0.1.0 | build  
+&nbsp; | &nbsp; | v0.1.1 | build  
+[grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support | v0.1.0 | vulnerability build  
+&nbsp; | &nbsp; | v0.1.1 | build  
+[grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | v0.1.0 | build  
+&nbsp; | &nbsp; | v0.1.1 | build  
+[phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event | v0.1.10 |  🎉 
+&nbsp; | &nbsp; | v0.1.11 |  🎉 
 
 The **issues** column contains the IDs of the failed checkers.
