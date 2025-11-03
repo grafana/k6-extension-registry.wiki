@@ -27,16 +27,16 @@ issue_versions_count | Number of extensions without semantic versioning git tags
 
 ```mermaid
 pie showData
-"community" : 5
-"official" : 11
+"community" : 10
+"official" : 9
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-tier_community_count | Number of extension in the community' tier | 5
-tier_official_count | Number of extensions in the 'official' tier | 11
+tier_community_count | Number of extension in the community' tier | 10
+tier_official_count | Number of extensions in the 'official' tier | 9
 
 
 </div>
@@ -65,12 +65,12 @@ The table below contains all available metrics from the registry.
 
 Metric | Description | Value
 -------|-------|------------
-extension_count | The total number of extensions | 16 
+extension_count | The total number of extensions | 19 
 issue_build_count | Number of extensions not buildable with the latest k6 version | 14 
 issue_module_count | Number of extensions without valid go.mod | 14 
 issue_versions_count | Number of extensions without semantic versioning git tags | 14 
-tier_community_count | Number of extension in the community' tier | 5 
-tier_official_count | Number of extensions in the 'official' tier | 11 
+tier_community_count | Number of extension in the community' tier | 10 
+tier_official_count | Number of extensions in the 'official' tier | 9 
 
 
 </div>
