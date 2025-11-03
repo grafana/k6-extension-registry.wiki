@@ -8,7 +8,6 @@ Repository | Description
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
-[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
@@ -29,7 +28,6 @@ Repository | Description
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
-[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
@@ -50,7 +48,6 @@ Repository | Description
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
-[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
@@ -71,7 +68,6 @@ Repository | Description
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
-[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
@@ -92,7 +88,6 @@ Repository | Description
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
-[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers

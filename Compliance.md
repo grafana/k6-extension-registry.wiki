@@ -22,7 +22,7 @@ Repository | Issues | Description
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | security vulnerability module versions build   | Test Prometheus Remote Write-compatible endpoints
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | security vulnerability module versions build   | DNS resolution and lookups in your tests
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | security vulnerability module versions build   | Generate fake data in your tests
-[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | security vulnerability module versions build   | ICMP protocol support for k6
+[grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) |  🎉  | ICMP protocol support for k6
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | security vulnerability module versions build   | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | security vulnerability module versions build   | MQTT protocol support for k6
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | security vulnerability module versions build   | Load-test SQL Servers
