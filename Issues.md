@@ -21,6 +21,7 @@ Repository | Description | Versions
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Add fault injection capabilities to k6, following the chaos engineering principles. | v0.3.17 
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | v0.4.0 v0.4.1 v0.4.2 v0.4.3 
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | v1.0.0 v1.0.1 
+[grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection | v0.1.0 
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages. | v1.0.0 
 
 ## vulnerability

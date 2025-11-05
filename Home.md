@@ -26,6 +26,7 @@ Repository | Description | Tier
 [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support | community
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | community
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event | community
+[grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection | community
 
 
 The list can be downloaded in [JSON format](https://registry.k6.io/registry.json) using the command below.

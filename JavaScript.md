@@ -18,6 +18,7 @@ Name | Description
 [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests
+[grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event
 
