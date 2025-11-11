@@ -5,6 +5,7 @@ The following extensions are not buildable with the latest ([v1.4.0](https://git
 
 Repository | Description | Versions
 -----------|-------------|----------
+[grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | v1.0.0 
 [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support | v0.1.0 v0.1.1 
 [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support | v0.1.0 v0.1.1 
 [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | v0.1.0 v0.2.0 v0.2.1 

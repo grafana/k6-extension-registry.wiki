@@ -7,7 +7,7 @@ Official extensions must pass all compliance checks.
 
 ## Key Results
 
-### Pass all checks: 4 / 9 (44%)
+### Pass all checks: 3 / 9 (33%)
 
 
 
@@ -15,6 +15,7 @@ The following extensions have compliance issues.
 
 Name | Description | Issues
 -----|-------------|--------
+[grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | build 
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | security 
 [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | build 
 [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | build 
