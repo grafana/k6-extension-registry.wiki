@@ -7,14 +7,14 @@ Metrics by extension compliance issues. Since an extension may have several comp
 
 ```mermaid
 pie showData title 
-"build" : 6
+"build" : 5
 ```
 
 <div align="center">
 
 Metric | Description | Value
 -------|-------|------------
-issue_build_count | Number of extensions not buildable with the latest k6 version | 6
+issue_build_count | Number of extensions not buildable with the latest k6 version | 5
 
 
 </div>
@@ -62,7 +62,7 @@ The table below contains all available metrics from the registry.
 Metric | Description | Value
 -------|-------|------------
 extension_count | The total number of extensions | 20 
-issue_build_count | Number of extensions not buildable with the latest k6 version | 6 
+issue_build_count | Number of extensions not buildable with the latest k6 version | 5 
 tier_community_count | Number of extension in the community' tier | 11 
 tier_official_count | Number of extensions in the 'official' tier | 9 
 
