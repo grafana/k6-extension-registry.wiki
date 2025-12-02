@@ -21,7 +21,7 @@ Repository | Description | Version | Issues
 -----------|-------------|---------|--------
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints | v0.3.2 | security  
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | This extension provides k6 with the required functionality required to load test distributed tracing backends. | v0.0.9 | security vulnerability  
-[grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Add fault injection capabilities to k6, following the chaos engineering principles. | v0.3.17 | security  
+[grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Add fault injection capabilities to k6, following the chaos engineering principles. | v0.3.17 | security vulnerability  
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | v1.0.0 |  🎉 
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | v0.4.0 | security  
 &nbsp; | &nbsp; | v0.4.1 | security  
@@ -48,8 +48,8 @@ Repository | Description | Version | Issues
 &nbsp; | &nbsp; | v0.2.1 | build  
 [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | v0.1.0 | build  
 &nbsp; | &nbsp; | v0.1.1 | build  
-[grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | v0.1.0 | build  
-&nbsp; | &nbsp; | v0.1.1 | build  
+[grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | v0.1.0 | vulnerability build  
+&nbsp; | &nbsp; | v0.1.1 | vulnerability build  
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | v0.1.0 | vulnerability  
 &nbsp; | &nbsp; | v0.1.1 | vulnerability  
 &nbsp; | &nbsp; | v0.1.2 |  🎉 
