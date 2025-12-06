@@ -35,9 +35,10 @@ Repository | Description | Versions
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | v0.4.0 v0.4.1 v0.4.2 v0.4.3 v0.4.4 
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | v1.0.0 v1.0.1 
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 
+[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | v1.0.0 v1.0.1 v1.0.2 v1.0.3 v1.0.4 v1.0.5 
 [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support | v0.1.0 v0.1.1 
 [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support | v0.1.0 v0.1.1 
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | v0.1.0 v0.1.1 
-[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | v0.1.0 v0.1.1 
+[grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | v0.1.0 v0.1.1 v0.1.2 v0.1.3 
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages. | v1.0.0 
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event | v0.1.10 v0.1.11 
