@@ -21,4 +21,5 @@ Name | Description
 [grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages.
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event
+[Tango-Tango/xk6-msgpack](https://github.com/Tango-Tango/xk6-msgpack) | k6 MessagePack extension
 

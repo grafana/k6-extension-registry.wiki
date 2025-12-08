@@ -27,6 +27,7 @@ Repository | Description | Tier
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | community
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event | community
 [grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection | community
+[Tango-Tango/xk6-msgpack](https://github.com/Tango-Tango/xk6-msgpack) | k6 MessagePack extension | community
 
 
 The list can be downloaded in [JSON format](https://registry.k6.io/registry.json) using the command below.

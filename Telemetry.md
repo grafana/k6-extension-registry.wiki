@@ -23,7 +23,7 @@ issue_build_count | Number of extensions not buildable with the latest k6 versio
 
 ```mermaid
 pie showData
-"community" : 11
+"community" : 12
 "official" : 9
 ```
 
@@ -31,7 +31,7 @@ pie showData
 
 Metric | Description | Value
 -------|-------|------------
-tier_community_count | Number of extension in the community' tier | 11
+tier_community_count | Number of extension in the community' tier | 12
 tier_official_count | Number of extensions in the 'official' tier | 9
 
 
@@ -61,9 +61,9 @@ The table below contains all available metrics from the registry.
 
 Metric | Description | Value
 -------|-------|------------
-extension_count | The total number of extensions | 20 
+extension_count | The total number of extensions | 21 
 issue_build_count | Number of extensions not buildable with the latest k6 version | 5 
-tier_community_count | Number of extension in the community' tier | 11 
+tier_community_count | Number of extension in the community' tier | 12 
 tier_official_count | Number of extensions in the 'official' tier | 9 
 
 
