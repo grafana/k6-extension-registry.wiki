@@ -47,8 +47,8 @@ Repository | Description | Version | Issues
 [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | v0.1.0 | vulnerability build  
 &nbsp; | &nbsp; | v0.2.0 | vulnerability build  
 &nbsp; | &nbsp; | v0.2.1 | vulnerability build  
-[grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | v0.1.0 | build  
-&nbsp; | &nbsp; | v0.1.1 | build  
+[grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | v0.1.0 | vulnerability build  
+&nbsp; | &nbsp; | v0.1.1 | vulnerability build  
 [grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | v0.1.0 | vulnerability build  
 &nbsp; | &nbsp; | v0.1.1 | vulnerability build  
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | v0.1.0 | vulnerability  
