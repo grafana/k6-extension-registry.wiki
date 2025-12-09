@@ -32,7 +32,7 @@ Repository | Description | Versions
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints | v0.3.2 
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | This extension provides k6 with the required functionality required to load test distributed tracing backends. | v0.0.9 
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Add fault injection capabilities to k6, following the chaos engineering principles. | v0.3.17 
-[grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | v1.0.0 
+[grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | v1.0.0 v1.0.1 
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | v0.4.0 v0.4.1 v0.4.2 v0.4.3 v0.4.4 
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | v1.0.0 v1.0.1 
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 

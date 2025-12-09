@@ -23,6 +23,7 @@ Repository | Description | Version | Issues
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | This extension provides k6 with the required functionality required to load test distributed tracing backends. | v0.0.9 | security vulnerability  
 [grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Add fault injection capabilities to k6, following the chaos engineering principles. | v0.3.17 | security vulnerability  
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | v1.0.0 | vulnerability  
+&nbsp; | &nbsp; | v1.0.1 | vulnerability  
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | v0.4.0 | security vulnerability  
 &nbsp; | &nbsp; | v0.4.1 | security vulnerability  
 &nbsp; | &nbsp; | v0.4.2 | security vulnerability  
