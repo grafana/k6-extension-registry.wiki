@@ -30,7 +30,7 @@ Repository | Description | Version | Issues
 &nbsp; | &nbsp; | v0.4.3 | security vulnerability  
 &nbsp; | &nbsp; | v0.4.4 | vulnerability  
 [grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6 | v0.1.0 | vulnerability  
-[grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | A k6 extension for interacting with Kubernetes clusters while testing. | v0.10.3 |  🎉 
+[grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | A k6 extension for interacting with Kubernetes clusters while testing. | v0.10.3 | vulnerability  
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | v1.0.0 | security vulnerability  
 &nbsp; | &nbsp; | v1.0.1 | security vulnerability  
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 | vulnerability  
