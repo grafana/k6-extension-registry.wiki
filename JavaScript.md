@@ -11,6 +11,7 @@ Name | Description
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | A k6 extension for interacting with Kubernetes clusters while testing.
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6
+[grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
 [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support
 [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support

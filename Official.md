@@ -6,6 +6,7 @@ Name | Description | Availability
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests
 [grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6
+[grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers
 [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support
 [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support

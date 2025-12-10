@@ -12,6 +12,7 @@ Repository | Description | Tier
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | official
 [grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6 | official
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | official
+[grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database | official
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | official
 [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | official
 [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | official
