@@ -16,7 +16,7 @@ The following extensions have compliance issues.
 Name | Description | Issues
 -----|-------------|--------
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | vulnerability 
-[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | security vulnerability 
+[grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | security 
 [grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6 | vulnerability 
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | vulnerability 
 [grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database | vulnerability 
