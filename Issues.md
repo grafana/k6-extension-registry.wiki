@@ -33,11 +33,9 @@ Repository | Description | Versions
 [grafana/xk6-dns](https://github.com/grafana/xk6-dns) | DNS resolution and lookups in your tests | v1.0.0 v1.0.1 
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | v1.0.0 v1.0.1 
 [grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database | v0.3.6 
-[grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support | v0.1.0 v0.1.1 
 [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support | v0.1.0 
 [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | v0.1.0 v0.2.0 v0.2.1 
 [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | v0.1.0 v0.1.1 
-[grafana/xk6-sql-driver-sqlserver](https://github.com/grafana/xk6-sql-driver-sqlserver) | xk6-sql driver extension for Microsoft SQL Server database support | v0.1.0 v0.1.1 
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | v0.1.0 v0.1.1 
 [grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection | v0.1.0 
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages. | v1.0.0 
