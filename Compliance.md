@@ -56,7 +56,7 @@ Repository | Description | Version | Issues
 &nbsp; | &nbsp; | v0.1.1 | vulnerability  
 &nbsp; | &nbsp; | v0.1.2 |  🎉 
 &nbsp; | &nbsp; | v0.1.3 |  🎉 
-[grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection | v0.1.0 | security vulnerability  
+[grafana/xk6-tls](https://github.com/grafana/xk6-tls) | TLS certificates validation and inspection | v0.1.0 | security  
 [mostafa/xk6-kafka](https://github.com/mostafa/xk6-kafka) | Load test Apache Kafka. Includes support for Avro messages. | v1.0.0 | security vulnerability  
 [phymbert/xk6-sse](https://github.com/phymbert/xk6-sse) | Server Sent Event | v0.1.10 |  🎉 
 &nbsp; | &nbsp; | v0.1.11 |  🎉 
