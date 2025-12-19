@@ -33,7 +33,7 @@ Repository | Description | Version | Issues
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | A k6 extension for interacting with Kubernetes clusters while testing. | v0.10.3 |  🎉 
 [grafana/xk6-loki](https://github.com/grafana/xk6-loki) | Test Grafana Loki log ingestion endpoints | v1.0.0 | security  
 &nbsp; | &nbsp; | v1.0.1 | security  
-[grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 |  🎉 
+[grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 | vulnerability  
 [grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database | v0.3.6 |  🎉 
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | v1.0.0 |  🎉 
 &nbsp; | &nbsp; | v1.0.1 |  🎉 
