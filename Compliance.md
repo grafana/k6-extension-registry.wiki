@@ -37,12 +37,12 @@ Repository | Description | Version | Issues
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 | vulnerability  
 &nbsp; | &nbsp; | v0.2.0 |  🎉 
 [grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database | v0.3.6 |  🎉 
-[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | v1.0.0 |  🎉 
-&nbsp; | &nbsp; | v1.0.1 |  🎉 
-&nbsp; | &nbsp; | v1.0.2 |  🎉 
-&nbsp; | &nbsp; | v1.0.3 |  🎉 
-&nbsp; | &nbsp; | v1.0.4 |  🎉 
-&nbsp; | &nbsp; | v1.0.5 |  🎉 
+[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | v1.0.0 | vulnerability  
+&nbsp; | &nbsp; | v1.0.1 | vulnerability  
+&nbsp; | &nbsp; | v1.0.2 | vulnerability  
+&nbsp; | &nbsp; | v1.0.3 | vulnerability  
+&nbsp; | &nbsp; | v1.0.4 | vulnerability  
+&nbsp; | &nbsp; | v1.0.5 | vulnerability  
 [grafana/xk6-sql-driver-azuresql](https://github.com/grafana/xk6-sql-driver-azuresql) | xk6-sql driver extension for Microsoft Azure SQL database support | v0.1.0 | build  
 &nbsp; | &nbsp; | v0.1.1 | build  
 [grafana/xk6-sql-driver-clickhouse](https://github.com/grafana/xk6-sql-driver-clickhouse) | xk6-sql driver extension for ClickHouse database support | v0.1.0 | vulnerability build  

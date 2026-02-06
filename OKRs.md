@@ -7,7 +7,7 @@ Official extensions must pass all compliance checks.
 
 ## Key Results
 
-### Pass all checks: 4 / 10 (40%)
+### Pass all checks: 3 / 10 (30%)
 
 
 
@@ -17,6 +17,7 @@ Name | Description | Issues
 -----|-------------|--------
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | security 
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | vulnerability 
+[grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | vulnerability 
 [grafana/xk6-sql-driver-mysql](https://github.com/grafana/xk6-sql-driver-mysql) | xk6-sql driver extension for MySQL database support | build 
 [grafana/xk6-sql-driver-postgres](https://github.com/grafana/xk6-sql-driver-postgres) | xk6-sql driver extension for Postgres database support | build 
 [grafana/xk6-ssh](https://github.com/grafana/xk6-ssh) | Use SSH connections in your tests | vulnerability 
