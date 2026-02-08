@@ -31,6 +31,7 @@ Repository | Description | Versions
 -----------|-------------|----------
 [grafana/xk6-client-prometheus-remote](https://github.com/grafana/xk6-client-prometheus-remote) | Test Prometheus Remote Write-compatible endpoints | v0.3.2 
 [grafana/xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) | This extension provides k6 with the required functionality required to load test distributed tracing backends. | v0.0.9 
+[grafana/xk6-disruptor](https://github.com/grafana/xk6-disruptor) | Add fault injection capabilities to k6, following the chaos engineering principles. | v0.3.17 
 [grafana/xk6-faker](https://github.com/grafana/xk6-faker) | Generate fake data in your tests | v0.4.0 v0.4.1 v0.4.2 v0.4.3 v0.4.4 
 [grafana/xk6-icmp](https://github.com/grafana/xk6-icmp) | ICMP protocol support for k6 | v0.1.0 v0.2.0 
 [grafana/xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) | A k6 extension for interacting with Kubernetes clusters while testing. | v0.10.3 
