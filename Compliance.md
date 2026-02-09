@@ -36,7 +36,7 @@ Repository | Description | Version | Issues
 &nbsp; | &nbsp; | v1.0.1 | security vulnerability  
 [grafana/xk6-mqtt](https://github.com/grafana/xk6-mqtt) | MQTT protocol support for k6 | v0.1.1 | vulnerability  
 &nbsp; | &nbsp; | v0.2.0 | vulnerability  
-[grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database | v0.3.6 |  🎉 
+[grafana/xk6-redis](https://github.com/grafana/xk6-redis) | Extension for Redis database | v0.3.6 | vulnerability  
 [grafana/xk6-sql](https://github.com/grafana/xk6-sql) | Load-test SQL Servers | v1.0.0 | vulnerability  
 &nbsp; | &nbsp; | v1.0.1 | vulnerability  
 &nbsp; | &nbsp; | v1.0.2 | vulnerability  
